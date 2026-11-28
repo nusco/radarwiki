@@ -175,16 +175,18 @@ First, check out how LLM Wiki does it:
 https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 https://llm-wiki.net/
 
-Note: potential bug. When you click on a link named `AGENTS.md` for a page that doesn't exist, Obsidian creates a page named `AGENTS` in a file named `AGENTS.md`. It should be a file named `AGENTS.md.md`.
-
 **WL-1 · MVP: Link the first mention**
 As a learner, I want the first mention of each related topic to be a link, even if that topic has no page yet, so that the wiki grows as I explore.
+
+Note: this should probably be scoped down to blips only. I changed my mind on allowing non-blips pages. (It's called "RadarWiki" after all, so it's better to keep the scope tight.)
 
 **WL-2 · MVP: Clicking a missing page gets a plan**
 As a learner, I want to click a link to a topic that has no plan and get one, so that I can follow my curiosity.
 - [ ] In Obsidian, clicking the link creates a stub (`status: pending`).
 - [ ] I ask the agent (e.g. in a sidebar) to fill it in. It asks for length and pace only if my learning preferences don't decide them.
 - [ ] The finished plan replaces the stub at the same path, so existing links keep working.
+
+Note: potential bug. When you click on a link named `AGENTS.md` for a page that doesn't exist, Obsidian creates a page named `AGENTS` in a file named `AGENTS.md`. It should be a file named `AGENTS.md.md`.
 
 **WL-3 · MVP: Fill all pending pages**
 As a learner, I want to say "fill all pending plans," so that I can click around freely and generate everything later.
