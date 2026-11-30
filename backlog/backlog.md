@@ -19,6 +19,11 @@ status: draft
 RadarWiki is a personal wiki of learning plans for Thoughtworks Technology Radar blips, stored as plain markdown on disk.
 Unlike AI-generated courses, the plans in RadarWiki point to material created by people: well-regarded courses, popular blog posts, sources you trust.
 
+## Personas
+
+_The Wikimaster_: An agent that maintains the wiki.
+_The Learner_: A human that uses the wiki to study.
+
 ### Principles
 
 1. **The agent writes the plan; people made the content.** Every linked resource is found through a real search and checked before it goes on the page. The agent never cites from memory.
@@ -43,25 +48,49 @@ Are they interested in fixing these, or should we live with them?
 **Find Related Blips When the Radar Lists None**
 
 As a Learner
-I want a learning plan to list related blips even when its blip's page lists none
+I want learning plans to list related blips even when their blips' pages list none
 So that older plans are connected to the rest of the wiki too.
 
-- [ ] Older blip pages have no "Related blips" section. None of the six smoke-test blips in "Manage Illegal Filename Characters in Blips" had one, from F# (2010) to TCR (November 2025). The `learning-plan` skill currently leaves the section out in that case.
-- [ ] To be decided: how the Wikimaster finds related blips on its own (for example, blips that the blip's text links to or mentions, blips in the same edition on the same topic, or later blips that replaced it), and whether the page says that the list comes from the Wikimaster rather than from Thoughtworks.
-- [ ] Note: find out when the Radar started listing related blips, to tell how many blips this affects.
+- [ ] Some blip pages have no "Related blips" section. For example, F# (2010) and TCR (November 2025) have none. When a blip's page lists no related blips, the Wikimaster picks related blips on its own, so every plan has a "Related blips" section with at least one blip.
+- [ ] When the blip's page lists related blips, even just one, the plan lists exactly those, and the Wikimaster adds none of its own.
+- [ ] The guiding question for each pick is: "Does it make sense for a Learner who just studied A to also know about B?" Each relationship is simple enough to describe in one sentence. Possible relationships, roughly from strongest to weakest:
+    - blips that are used together with this one, or work in close conjunction;
+    - blips that cover similar ground, or are alternatives to this one;
+    - blips that are used in a similar environment;
+    - blips that this one's text links to or mentions;
+    - blips that replaced this one, or that this one replaced;
+    - blips that are natural next steps or prerequisites in the Learner's path.
+  Picking is a judgement call: the Wikimaster imitates how Thoughtworks picks related blips on its own blip pages.
+- [ ] The list is never a dump. Its length is in the ballpark of the lists on Thoughtworks' blip pages: usually one to four blips, most often one or two.
+- [ ] A recent blip mostly gets recent related blips, and an obsolete blip can get obsolete ones. This is a tendency, not a rule: the guiding question wins. (For example, a Learner studying a modern technology may want to know the one it replaced.)
+- [ ] The Wikimaster's picks look exactly like the related blips that Thoughtworks lists, with the same format and the same kind of one-line note.
+- [ ] The existing plans that have no "Related blips" section get one.
 
-**Visualize as Obsidian graph**
-As a Learner
-I want to visualize the Radar Wiki as a graph in Obsidian
-So that I can plan and track my progress.
-- [ ] The repo contains an Obsidian graph configuration that shows all the `.md` pages in the `pages` folder.
-- [ ] Pages that are tagged as #done show up green. Pages tagged as #wip show up orange. Pages with any other tag (including #undone) are grey.
-- [ ] The README explains how to manage the graph and shows an image example.
-- [ ] The graph links show up as undirected.
-- [ ] The graph hides unresolved links (links to pages that don't exist yet).
-- [ ] The graph parameters result in a graph that is relatively readable even with a lot of nodes.
-- [ ] TO DECIDE: How do we avoid cluttering diffs? ( current best option: an `obsidian-integration` folder with instructions, a brief one-line mention in the `README`)
-- [ ] TO DECIDE: Any other comments from the agent worth discussing?
+**Manage homonymous blips**
+
+As a learner, I want to distinguish different blips that have the same name, to avoid confusing different topics.
+- [ ] Examples:
+          https://www.thoughtworks.com/radar/search?q=gremlin
+          https://www.thoughtworks.com/radar/search?q=zap
+- [ ] The Wikimaster disambiguates the blip name by adding its quadrant as a qualifier in the page file name:
+        - "Gremlin (Tools)"
+        - "Gremlin (Languages & Frameworks)"
+- [ ] If the quadrant isn't enough to disambiguate, the Wikimaster adds the year that the blip appeared:
+        - "Blip Name (Quadrant, Year)"
+- [ ] If a new blip conflicts with an earlier blip, the Wikimaster goes back and adds qualifiers to the earlier version of the blip. It also updates all the links to the earlier version of the blip.
+- [ ] The same rules apply if two blips differ only by capitalization. In this case, the file names keep the capitalization of the blip, but also qualify it, because (for example) "ZAP" and "Zap" count as homonym on a Mac, where ZAP.md and Zap.md would normally be the same file. (This is different from the capitalization rules in "Curate Updated Blips", that covers blips whose name changed.)
+        - "Zap (Languages & Frameworks)"
+        - "ZAP (Tools)"
+- [ ] In case of ambiguous request from the Learner, the Wikimaster asks for detail. If the learner asks to "update the Gremlin plan", the Wikimaster asks which Gremlin. The skill now says that a blip under the name you used is the blip, which doesn't settle it when there are more than one.
+- [ ] If the Wikimaster is asked to create a plan on a blip that has an omonymous other blip, it qualifies the name even if the other blip has no plan yet, so the file doesn't need to be renamed later.
+- [ ] Quadrants can change. If a blip moves, as litellm did, its file name goes stale. A short description, like "Gremlin (chaos engineering)", would avoid that, so it's worth keeping as an alternative.
+- [ ] So, notes for refinement:
+  - ZAP (OWASP security proxy) and Zap (Go logging library) differ only by capitalization, so they collide as file names on case-insensitive file systems. They aren't a capitalization rename: those are one blip, and these are two.
+  - If a request is ambiguous, like "a plan on Gremlin", the maintainer asks which blip I mean.
+  - Decide whether to disambiguate from the first plan, even if the other blip has no plan yet.
+  - A blip can change quadrant, which would make a quadrant-based name stale. A short description of the topic is an alternative.
+  - "(language)" doesn't work as a short label for every blip: Zap is a Go logging library, so "Zap (language)" would be wrong. "(framework)" or "(library)" would fit it better. If the short form has to be chosen per blip, it's close to the short description alternative.
+  - `tools/gremlin` is a SaaS tool for chaos experiments. `languages-and-frameworks/gremlin` has no description on its page, and is probably the graph query language.
 
 **Generate Page from Template**
 
@@ -80,6 +109,19 @@ As a learner, I want the Wiki pages to be generated from a template, so that I c
 - [ ] Changing the template doesn't automatically update the existing pages. I ask for that when I want it.
 - [ ] Obsidian's core Templates plugin is disabled.
 - [ ] The README's "Structure" section mentions the template.
+
+**Visualize as Obsidian graph**
+As a Learner
+I want to visualize the Radar Wiki as a graph in Obsidian
+So that I can plan and track my progress.
+- [ ] The repo contains an Obsidian graph configuration that shows all the `.md` pages in the `pages` folder.
+- [ ] Pages that are tagged as #done show up green. Pages tagged as #wip show up orange. Pages with any other tag (including #undone) are grey.
+- [ ] The README explains how to manage the graph and shows an image example.
+- [ ] The graph links show up as undirected.
+- [ ] The graph hides unresolved links (links to pages that don't exist yet).
+- [ ] The graph parameters result in a graph that is relatively readable even with a lot of nodes.
+- [ ] TO DECIDE: How do we avoid cluttering diffs? ( current best option: an `obsidian-integration` folder with instructions, a brief one-line mention in the `README`)
+- [ ] TO DECIDE: Any other comments from the agent worth discussing?
 
 **Update Plan for Returning Blip**
 
@@ -123,30 +165,6 @@ As a learner, I want to tell the maintainer that two blips are aliases of each o
   - Until this is done, a request for a plan on the older blip creates a separate plan.
   - The `[[Agent Scan|MCP-Scan]]` link example in `SKILL.md` may need revisiting.
   - An old alias can also appear in a blip's "Related blips". For example, the MCP blip lists MCP-Scan, which its page currently links as `[[Agent Scan|MCP-Scan]]`.
-
-**Manage homonymous blips**
-
-As a learner, I want to distinguish different blips that have the same name, to avoid confusing different topics.
-- [ ] Examples:
-          https://www.thoughtworks.com/radar/search?q=gremlin
-          https://www.thoughtworks.com/radar/search?q=zap
-- [ ] To be decided. We should probably disambiguate the blip name in the file name and any list of multiple blips, adding the quadrant name:
-        - "Gremlin (Tools)"
-        - "Gremlin (Languages & Frameworks)"
-    or, shorter:
-        - "Gremlin (tool)"
-        - "Gremlin (language)"
-- [ ] Also deal with the case where blips differ only by capitalization. "ZAP" and "Zap" count as homonyms. On a Mac, ZAP.md and Zap.md would normally be the same file. They also mustn't be mistaken for the capitalization rename in "Curate Updated Blips", which is about one blip whose name changed.
-- [ ] An ambiguous request should prompt a question. If you ask for "a plan on Gremlin", the maintainer should ask which one. The skill now says that a blip under the name you used is the blip, which doesn't settle it when there are two.
-- [ ] When to disambiguate. I'd add the quadrant from the first plan, even if the other blip has no plan yet, so the file never needs renaming later.
-- [ ] Quadrants can change. If a blip moves, as litellm did, its file name goes stale. A short description, like "Gremlin (chaos engineering)", would avoid that, so it's worth keeping as an alternative.
-- [ ] So, notes for refinement:
-  - ZAP (OWASP security proxy) and Zap (Go logging library) differ only by capitalization, so they collide as file names on case-insensitive file systems. They aren't a capitalization rename: those are one blip, and these are two.
-  - If a request is ambiguous, like "a plan on Gremlin", the maintainer asks which blip I mean.
-  - Decide whether to disambiguate from the first plan, even if the other blip has no plan yet.
-  - A blip can change quadrant, which would make a quadrant-based name stale. A short description of the topic is an alternative.
-  - "(language)" doesn't work as a short label for every blip: Zap is a Go logging library, so "Zap (language)" would be wrong. "(framework)" or "(library)" would fit it better. If the short form has to be chosen per blip, it's close to the short description alternative.
-  - `tools/gremlin` is a SaaS tool for chaos experiments. `languages-and-frameworks/gremlin` has no description on its page, and is probably the graph query language.
 
 **Visualize progress in graph**
 As a learner I want to visualize the learning plans in the Obsidian grap with different color to see which ones I completed.
