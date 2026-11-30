@@ -3,7 +3,7 @@
 - **Radar edition:** April 2023 and September 2023
 - **Quadrant:** Techniques
 - **Ring:** Trial
-- **Updated:** 2026-11-27
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know a CI/CD platform, such as GitHub Actions. The examples use GitHub Actions, but the ideas apply to any platform.
@@ -46,3 +46,9 @@ This plan covers it. The wider idea of never trusting a network or a workload by
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Zero trust security for CI/CD](https://www.thoughtworks.com/radar/techniques/zero-trust-security-for-ci-cd) now that you know the topic.
+
+## Related blips
+
+- **[[OIDC for GitHub Actions]]**: one of the techniques in this blip, applied to GitHub Actions.
+- **[[Zero trust architecture]]**: the general principles behind this blip.
+- **[[zizmor]]**: a static analysis tool that catches exploitable misconfigurations in GitHub Actions workflows.

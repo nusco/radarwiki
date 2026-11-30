@@ -57,8 +57,6 @@ description: The structure of a learning plan, section by section. It only conta
 
 ## Related blips
 
-{Optional: this whole section, heading included. Leave it out if the blip's page lists no related blips.}
-
 - **[[{Related blip}]]**: {why}.
 - **[[{Related blip}]]**: {why}.
 - {...}

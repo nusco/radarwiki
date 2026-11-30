@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Techniques
 - **Ring:** Assess
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know how to write a simple skill, from [[Agent Skills]].
@@ -33,3 +33,9 @@ This plan covers it. The technique responds to a wider problem, covered in [[AI-
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Semantic review of AI-edited prose](https://www.thoughtworks.com/radar/techniques/semantic-review-of-ai-edited-prose) now that you know the topic.
+
+## Related blips
+
+- **[[AI-driven documentation sprawl]]**: the flood of agent-written documents that this review helps keep in check.
+- **[[Interactive visual plans with agents]]**: another way to help humans review agent-written plans.
+- **[[Human-in-the-loop theater]]**: agent-assisted semantic review is one of the alternatives to empty approval steps.

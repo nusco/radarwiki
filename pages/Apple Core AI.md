@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Languages & Frameworks
 - **Ring:** Assess
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan builds on [[Small language models]], which covers the models that fit on a device.
@@ -32,3 +32,8 @@ This plan is enough unless you build for Apple platforms.
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Apple Core AI](https://www.thoughtworks.com/radar/languages-and-frameworks/apple-core-ai) now that you know the topic.
+
+## Related blips
+
+- **[[Small language models]]**: Apple Core AI runs small foundation models directly on devices.
+- **[[On-device LLM inference]]**: the broader technique of running LLMs on phones and laptops, which Apple Core AI makes native on iOS.

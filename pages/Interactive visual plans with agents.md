@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Techniques
 - **Ring:** Trial
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -35,3 +35,8 @@ I left out Builder.io's blog post about its plan tool: it's mostly a product pit
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Interactive visual plans with agents](https://www.thoughtworks.com/radar/techniques/interactive-visual-plans-with-agents) now that you know the topic.
+
+## Related blips
+
+- **[[Spec-driven development]]**: plans and specs that agents implement, usually as long text documents.
+- **[[Semantic review of AI-edited prose]]**: another way to help humans review agent-written plans before implementation.

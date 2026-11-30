@@ -3,7 +3,7 @@
 - **Radar edition:** March 2022 and November 2026
 - **Quadrant:** Platforms
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -30,3 +30,8 @@ This plan is enough for a generalist. Distributed transactions in general, and t
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Temporal](https://www.thoughtworks.com/radar/platforms/temporal) now that you know the topic.
+
+## Related blips
+
+- **[[Restate]]**: a durable execution platform that fills the same role.
+- **[[Ignoring durability in agent workflows]]**: the antipattern that durable execution platforms like Temporal help avoid in agent systems.

@@ -3,7 +3,7 @@
 - **Radar edition:** November 2025
 - **Quadrant:** Tools
 - **Ring:** Assess
-- **Updated:** 2026-11-24
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -42,3 +42,8 @@ This plan covers it.
 ## Review the blip
 
 - [ ] **~10 min** · Re-read [Serena](https://www.thoughtworks.com/radar/tools/serena) now that you know the topic.
+
+## Related blips
+
+- **[[Code intelligence as agentic tooling]]**: the technique that Serena implements, giving agents IDE-like operations on code.
+- **[[Claude Code]]**: one of the coding agents that Serena equips.

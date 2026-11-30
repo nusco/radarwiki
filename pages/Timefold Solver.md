@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Tools
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -33,3 +33,7 @@ This plan is enough for a generalist. Constraint solving is a field of its own (
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Timefold Solver](https://www.thoughtworks.com/radar/tools/timefold-solver) now that you know the topic.
+
+## Related blips
+
+- **[[OR-Tools]]**: Google's open-source suite for the same kind of combinatorial optimization problems.

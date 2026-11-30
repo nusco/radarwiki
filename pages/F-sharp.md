@@ -3,7 +3,7 @@
 - **Radar edition:** April 2010 to October 2012 (six editions)
 - **Quadrant:** Languages & Frameworks
 - **Ring:** Assess
-- **Updated:** 2026-11-27
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 The Radar last mentioned F# in 2012, and it never became mainstream, so this plan is short. It focuses on the idea from F# that matters most today: designing with types.
@@ -40,3 +40,8 @@ This plan covers it. If you want to write F# for real, the rest of the [Designin
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [F#](https://www.thoughtworks.com/radar/languages-and-frameworks/f) now that you know the topic.
+
+## Related blips
+
+- **[[Clojure]]**: one of the three functional languages, with F# and Scala, that the Radar tracked together.
+- **[[Scala, the good parts]]**: like F#, Scala combines the object and functional paradigms, on the JVM instead of .NET.

@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Techniques
 - **Ring:** Caution
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -34,3 +34,8 @@ This plan covers it.
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Stacked pull requests](https://www.thoughtworks.com/radar/techniques/stacked-pull-requests) now that you know the topic.
+
+## Related blips
+
+- **[[Peer review equals pull request]]**: another Caution blip on how a workflow built around pull requests creates review bottlenecks.
+- **[[GitHub merge queue]]**: a way to get closer to trunk-based development when a team works with pull requests.

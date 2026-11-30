@@ -3,7 +3,7 @@
 - **Radar edition:** May 2013
 - **Quadrant:** Languages & Frameworks
 - **Ring:** Trial
-- **Updated:** 2026-11-27
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This is a quick historical plan: the frameworks in the blip have been replaced, but the problem they solved hasn't.
@@ -30,3 +30,8 @@ This plan covers it. Today's frontend frameworks are a different topic, and bett
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [JavaScript MV* frameworks](https://www.thoughtworks.com/radar/languages-and-frameworks/javascript-mv-frameworks) now that you know the topic.
+
+## Related blips
+
+- **[[AngularJS and Knockout]]**: the front-runners among JavaScript MV* frameworks in the previous Radar.
+- **[[Backbone.js]]**: an MV* framework that the same edition put on Hold, as "an abstraction pushed too far".

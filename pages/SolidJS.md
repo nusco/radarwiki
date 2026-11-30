@@ -3,7 +3,7 @@
 - **Radar edition:** April 2023 and November 2026
 - **Quadrant:** Languages & Frameworks
 - **Ring:** Assess
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know a component-based UI framework, such as React.
@@ -34,3 +34,8 @@ This plan is enough for a generalist, unless you're choosing a frontend framewor
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [SolidJS](https://www.thoughtworks.com/radar/languages-and-frameworks/solidjs) now that you know the topic.
+
+## Related blips
+
+- **[[React JS]]**: the default UI library that SolidJS is an alternative to, with fine-grained reactivity instead of a virtual DOM.
+- **[[Svelte]]**: another compiled, performance-focused alternative to React.

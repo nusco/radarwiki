@@ -3,7 +3,7 @@
 - **Radar edition:** April 2026 and November 2026
 - **Quadrant:** Techniques
 - **Ring:** Adopt
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -45,3 +45,10 @@ This plan covers the technique. The tools themselves have their own blips, and a
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Mutation testing](https://www.thoughtworks.com/radar/techniques/mutation-testing) now that you know the topic.
+
+## Related blips
+
+- **[[Pitest]]**: mutation testing for Java.
+- **[[cargo-mutants]]**: mutation testing for Rust.
+- **[[TLA+]]**: formal models, another way to verify agent-generated code alongside mutation testing.
+- **[[Human-in-the-loop theater]]**: instead of approving changes they can't judge, humans can steer agents with techniques like mutation testing.

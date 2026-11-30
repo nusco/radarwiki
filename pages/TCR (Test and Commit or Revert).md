@@ -3,7 +3,7 @@
 - **Radar edition:** November 2025
 - **Quadrant:** Techniques
 - **Ring:** Trial
-- **Updated:** 2026-11-27
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know test-driven development (TDD).
@@ -48,3 +48,7 @@ This plan covers it. If you use TCR with an agent, [[Agent Skills]] are a natura
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [TCR (Test && Commit || Revert)](https://www.thoughtworks.com/radar/techniques/tcr-test-commit-revert) now that you know the topic.
+
+## Related blips
+
+- **[[AI-aided test-first development]]**: another test-first workflow adapted to generative AI.

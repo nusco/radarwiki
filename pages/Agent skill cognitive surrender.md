@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Techniques
 - **Ring:** Caution
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know what [[Agent Skills]] are, and that you've installed some.
@@ -34,3 +34,9 @@ This plan covers it. The opposite habit, curating a few skills that fit your dom
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Agent skill cognitive surrender](https://www.thoughtworks.com/radar/techniques/agent-skill-cognitive-surrender) now that you know the topic.
+
+## Related blips
+
+- **[[Agent Skills]]**: the open standard behind the skill libraries that this antipattern warns about.
+- **[[mattpocock-skills|mattpocock/skills]]**: a skill library that Thoughtworks recommends because its skills are small and easy to adapt, with this antipattern as the caveat.
+- **[[Agent instruction bloat]]**: importing external skill sets wholesale is one way agent instructions grow long, contradictory and stale.

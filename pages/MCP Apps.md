@@ -3,7 +3,7 @@
 - **Radar edition:** April 2026
 - **Quadrant:** Platforms
 - **Ring:** Assess
-- **Updated:** 2026-11-24
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -39,3 +39,8 @@ This plan covers it for a generalist. If you build agent products with a UI, als
 ## Review the blip
 
 - [ ] **~10 min** · Re-read [MCP Apps](https://www.thoughtworks.com/radar/platforms/mcp-apps) now that you know the topic.
+
+## Related blips
+
+- **[[Model Context Protocol (MCP)]]**: MCP Apps is its first official extension.
+- **[[AG-UI Protocol]]**: an alternative that keeps agent UIs in a separate layer, instead of inside MCP servers.

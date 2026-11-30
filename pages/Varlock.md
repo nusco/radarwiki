@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Tools
 - **Ring:** Assess
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -30,3 +30,8 @@ This plan covers it.
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Varlock](https://www.thoughtworks.com/radar/tools/varlock) now that you know the topic.
+
+## Related blips
+
+- **[[Agent sandboxing]]**: restricting what agents can reach, including credentials.
+- **[[Secrets as a service]]**: the vault-based approach that Varlock builds on to resolve secrets at runtime.

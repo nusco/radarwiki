@@ -3,7 +3,7 @@
 - **Radar edition:** April 2026
 - **Quadrant:** Tools
 - **Ring:** Assess
-- **Updated:** 2026-11-24
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know the lethal trifecta and toxic flows, from [[Toxic flow analysis for AI]].
@@ -42,3 +42,9 @@ This plan covers it.
 ## Review the blip
 
 - [ ] **~10 min** · Re-read [Agent Scan](https://www.thoughtworks.com/radar/tools/agent-scan) now that you know the topic.
+
+## Related blips
+
+- **[[Model Context Protocol (MCP)]]**: Agent Scan inventories and tests the MCP servers an agent uses, and the MCP blip recommends it (as MCP-Scan) to catch toxic flows.
+- **[[Toxic flow analysis for AI]]**: Thoughtworks uses Agent Scan to perform this analysis.
+- **[[Agent Skills]]**: Agent Scan also scans skills, which can hide malicious instructions.

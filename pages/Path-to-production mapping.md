@@ -3,7 +3,7 @@
 - **Radar edition:** October 2022 and November 2026
 - **Quadrant:** Techniques
 - **Ring:** Adopt
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -45,3 +45,9 @@ This plan covers the technique. The practice it comes from, Continuous Delivery,
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Path-to-production mapping](https://www.thoughtworks.com/radar/techniques/path-to-production-mapping) now that you know the topic.
+
+## Related blips
+
+- **[[Coding throughput as a measure of productivity]]**: the trap of measuring coding speed instead of the end-to-end flow.
+- **[[DORA metrics]]**: metrics for the delivery flow that a path-to-production map helps improve.
+- **[[Agent pipeline responsibility]]**: when you map the path to production, include the role of coding agents in your build policy.

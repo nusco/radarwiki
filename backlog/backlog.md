@@ -45,27 +45,6 @@ Are they interested in fixing these, or should we live with them?
 
 ### My Backlog
 
-**Find Related Blips When the Radar Lists None**
-
-As a Learner
-I want learning plans to list related blips even when their blips' pages list none
-So that older plans are connected to the rest of the wiki too.
-
-- [ ] Some blip pages have no "Related blips" section. For example, F# (2010) and TCR (November 2025) have none. When a blip's page lists no related blips, the Wikimaster picks related blips on its own, so every plan has a "Related blips" section with at least one blip.
-- [ ] When the blip's page lists related blips, even just one, the plan lists exactly those, and the Wikimaster adds none of its own.
-- [ ] The guiding question for each pick is: "Does it make sense for a Learner who just studied A to also know about B?" Each relationship is simple enough to describe in one sentence. Possible relationships, roughly from strongest to weakest:
-    - blips that are used together with this one, or work in close conjunction;
-    - blips that cover similar ground, or are alternatives to this one;
-    - blips that are used in a similar environment;
-    - blips that this one's text links to or mentions;
-    - blips that replaced this one, or that this one replaced;
-    - blips that are natural next steps or prerequisites in the Learner's path.
-  Picking is a judgement call: the Wikimaster imitates how Thoughtworks picks related blips on its own blip pages.
-- [ ] The list is never a dump. Its length is in the ballpark of the lists on Thoughtworks' blip pages: usually one to four blips, most often one or two.
-- [ ] A recent blip mostly gets recent related blips, and an obsolete blip can get obsolete ones. This is a tendency, not a rule: the guiding question wins. (For example, a Learner studying a modern technology may want to know the one it replaced.)
-- [ ] The Wikimaster's picks look exactly like the related blips that Thoughtworks lists, with the same format and the same kind of one-line note.
-- [ ] The existing plans that have no "Related blips" section get one.
-
 **Manage homonymous blips**
 
 As a learner, I want to distinguish different blips that have the same name, to avoid confusing different topics.

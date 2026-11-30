@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Languages & Frameworks
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -30,3 +30,8 @@ This plan covers it for a generalist. Running it in production needs more: choos
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [OpenFGA](https://www.thoughtworks.com/radar/languages-and-frameworks/openfga) now that you know the topic.
+
+## Related blips
+
+- **[[SpiceDB]]**: another authorization system inspired by Google's Zanzibar.
+- **[[Open Policy Agent (OPA)]]**: a different approach to authorization: policies written as code, instead of relationships between users and resources.

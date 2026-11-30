@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Tools
 - **Ring:** Assess
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -32,3 +32,8 @@ This plan covers it. Running tools like this safely is covered in [[Agent sandbo
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Deepsec](https://www.thoughtworks.com/radar/tools/deepsec) now that you know the topic.
+
+## Related blips
+
+- **[[Threat modeling]]**: the human-led practice for finding the risks that automated scans can miss.
+- **[[zizmor]]**: a deterministic security scanner for GitHub Actions, which Thoughtworks likes amid the attention on AI-powered scanning.

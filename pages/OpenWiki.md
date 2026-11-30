@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Tools
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan builds on [[Agent-maintained knowledge bases]], the technique that OpenWiki automates for a codebase.
@@ -32,3 +32,9 @@ This plan covers it. Keeping a generated wiki from becoming clutter is covered i
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [OpenWiki](https://www.thoughtworks.com/radar/tools/openwiki) now that you know the topic.
+
+## Related blips
+
+- **[[Agent-maintained knowledge bases]]**: the broader technique, which OpenWiki applies to a single repository's documentation.
+- **[[AI-driven documentation sprawl]]**: what happens when generated documentation drifts from reality.
+- **[[Anchoring coding agents to a reference application]]**: coding agents can query an OpenWiki for current conventions, instead of relying on static templates.

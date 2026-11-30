@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Tools
 - **Ring:** Assess
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan builds on [[Open-weight models]].
@@ -32,3 +32,8 @@ This plan covers it. Open-weight models in general are covered in [[Open-weight 
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [GLM](https://www.thoughtworks.com/radar/tools/glm) now that you know the topic.
+
+## Related blips
+
+- **[[Open-weight models]]**: GLM is one of the open-weight model families that Thoughtworks evaluates for production work.
+- **[[Blanket frontier model usage]]**: the antipattern that open-weight models like GLM help avoid.

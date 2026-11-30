@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Tools
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know what a design system is, and that you've seen Figma.
@@ -34,3 +34,8 @@ This plan is enough unless you work on a design system. In that case, follow the
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Figma Code Connect](https://www.thoughtworks.com/radar/tools/figma-code-connect) now that you know the topic.
+
+## Related blips
+
+- **[[Design systems]]**: Code Connect maps a design system's Figma components to their code, and its output is only as reliable as the design system.
+- **[[Figma Make]]**: Figma's AI prototyping tool, which builds on design-system components for the step before production code.

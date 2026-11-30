@@ -106,7 +106,17 @@ One to three short activities, for the learner who wants to know more about the 
 
 List the "Related blips" from this blip's page on the Thoughtworks Radar, each followed by a brief note explaining why it's related. Base each note on what the two blips' pages say about each other. Only when they say nothing about the relation, write your own reason, from your research. For example, the page for "Agent Plugins" (https://www.thoughtworks.com/radar/platforms/agent-plugins) lists related blips "Model Context Protocol (MCP)" and "Agent Skills". These could appear as "**[[Model Context Protocol (MCP)]]**: a plugin can package MCP servers." and "**[[Agent Skills]]**: a plugin can package skills, and a skills repository can double as a plugin."
 
-If the blip's page lists no related blips, leave out the whole section, heading included. Don't add blips that only the plan's other sections link to: those links stay where they are, and the section lists only what Thoughtworks lists.
+If the blip's page lists related blips, even just one, list exactly those: don't add blips of your own, even ones that the plan's other sections link to.
+
+If the blip's page lists no related blips, as many older pages don't, pick them yourself, so that every plan has this section with at least one blip:
+
+- **Ask: does it make sense for a learner who just studied this blip to also know about that one?** Pick only blips whose relationship you can say in one sentence. Roughly from strongest to weakest, a related blip can be used together with this one, cover similar ground or be an alternative to it, be used in a similar environment, be linked or mentioned in this blip's text, have replaced this one or been replaced by it, or be a natural next step or prerequisite. These are a judgment call, not a checklist: imitate how Thoughtworks picks related blips on its own blip pages.
+- **Look for blips that list this one.** If another blip's page lists this blip among its related blips, Thoughtworks already judged the two related, so that blip is a strong candidate. Look for them in the "Related blips" sections of the existing pages in the `pages` folder, and in the pages of the candidates you read.
+- **Keep the list short,** in the ballpark of Thoughtworks' own lists: usually one to four blips, most often one or two. Never a dump.
+- **Match the blip's era.** A recent blip mostly gets recent related blips, and an obsolete one can get obsolete ones. This is a tendency, not a rule: a learner studying a modern technology may well want to know the one it replaced.
+- **Pick only real blips,** from the `Thoughtworks Radar` folder, and write each note as above: from what the two blips' pages say, or from your research when they say nothing about the relation.
+- **Write them like the ones Thoughtworks lists,** with the same format and the same kind of note, and nothing to set them apart.
+- **Go back when you find a new link.** When you write a plan, check each blip that its blip's page lists as related. If one of them already has a plan whose own blip's page lists no related blips, add the new plan's blip to that plan's "Related blips" section: Thoughtworks judged the two related. Check the blip's page, because a list you picked looks the same as one from Thoughtworks. Keep the list short, so the new blip may replace a weaker pick. Completed pages follow the rules in `radarwiki`: ask first.
 
 ## Learning preferences
 

@@ -3,7 +3,7 @@
 - **Radar edition:** May 2020 and October 2020
 - **Quadrant:** Techniques
 - **Ring:** Trial
-- **Updated:** 2026-11-27
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -38,3 +38,9 @@ This plan covers it. The blip mentions two collaboration tools that have their o
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Use "remote native" processes and approaches](https://www.thoughtworks.com/radar/techniques/use-remote-native-processes-and-approaches) now that you know the topic.
+
+## Related blips
+
+- **[[Visual Studio Live Share]]**: the remote pairing tool that the blip names.
+- **[[MURAL]]**: the online whiteboard that the blip names for remote workshops.
+- **[[Pragmatic remote pairing]]**: how to adapt pair programming to remote teams.

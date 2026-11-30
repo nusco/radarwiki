@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Techniques
 - **Ring:** Assess
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -33,3 +33,8 @@ This plan covers it. BDD tools such as Cucumber take the idea further, with test
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Tests as data over tests as code](https://www.thoughtworks.com/radar/techniques/tests-as-data-over-tests-as-code) now that you know the topic.
+
+## Related blips
+
+- **[[Spec-driven development]]**: another way to constrain what coding agents produce with structured artifacts.
+- **[[Mutation testing]]**: another guardrail on the quality of AI-generated tests.

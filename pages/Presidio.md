@@ -3,7 +3,7 @@
 - **Radar edition:** April 2025, November 2025 and November 2026
 - **Quadrant:** Languages & Frameworks
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -29,3 +29,8 @@ This plan covers it. Protecting conversations with LLMs in other ways is covered
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Presidio](https://www.thoughtworks.com/radar/languages-and-frameworks/presidio) now that you know the topic.
+
+## Related blips
+
+- **[[LLM Guardrails]]**: filters around LLM applications, and Presidio's PII detection is one of them when teams integrate with LLMs.
+- **[[Differential privacy]]**: another way to protect individuals in data, and a reminder that anonymized data can still reveal them.

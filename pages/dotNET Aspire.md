@@ -3,7 +3,7 @@
 - **Radar edition:** April 2025
 - **Quadrant:** Languages & Frameworks
 - **Ring:** Assess
-- **Updated:** 2026-11-27
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know Docker. You'll need a container runtime, such as Docker Desktop or Podman, for the exercise.
@@ -45,3 +45,8 @@ This plan covers it, unless you work on .NET or distributed apps daily: then Asp
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [.NET Aspire](https://www.thoughtworks.com/radar/languages-and-frameworks/net-aspire) now that you know the topic.
+
+## Related blips
+
+- **[[OpenTelemetry]]**: Aspire's local dashboards show the logs, traces and metrics that services send through OpenTelemetry.
+- **[[Dapr]]**: another tool for building distributed applications, which Aspire can run as part of its local setup.

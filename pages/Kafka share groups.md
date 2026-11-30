@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Platforms
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know how Kafka topics, partitions and consumer groups work.
@@ -34,3 +34,7 @@ This plan covers it. The original proposal, [KIP-932](https://cwiki.apache.org/c
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Kafka share groups](https://www.thoughtworks.com/radar/platforms/kafka-share-groups) now that you know the topic.
+
+## Related blips
+
+- **[[Apache Kafka]]**: Kafka's original design scales consumers while keeping strict ordering, which share groups give up to work like a queue.

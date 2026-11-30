@@ -3,7 +3,7 @@
 - **Radar edition:** April 2026 and November 2026
 - **Quadrant:** Tools
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -30,3 +30,8 @@ This plan covers it. Recording whole agent sessions, rather than line attributio
 ## Review the blip
 
 - [ ] **~5 min** · Re-read [Git AI](https://www.thoughtworks.com/radar/tools/git-ai) now that you know the topic.
+
+## Related blips
+
+- **[[Agent Trace]]**: an open specification for AI code attribution, which Git AI implements.
+- **[[Entire CLI]]**: also hooks into Git, to keep agent sessions next to the commits they produced.
