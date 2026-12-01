@@ -3,7 +3,7 @@
 - **Radar edition:** April 2026
 - **Quadrant:** Techniques
 - **Ring:** Caution
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know what an MCP server is and how to add one to Claude Code, from [[Model Context Protocol (MCP)]].
@@ -34,7 +34,7 @@ Code execution against MCP servers, the middle path that keeps the servers but l
 
 See the difference between the two approaches on your own task.
 
-- [ ] **~45 min** · **Do:** Ask Claude Code to build the same small capability twice: count how many items in `Thoughtworks Radar/<volume>-thoughtworks-radar-<edition>.md` are ticked and how many aren't. First as a one-tool MCP server, added with `claude mcp add`. Then as a CLI script (`radar-progress 2025-november`) with `--help` and JSON output, plus a minimal `~/.claude/skills/radar-progress/SKILL.md` (a name, a description, and three lines on how to run the script). Ask "how far along am I with the November 2025 Radar?" twice: once with only the MCP server enabled, and once with only the skill. Run `/context` after each and compare.
+- [ ] **~45 min** · **Do:** Ask Claude Code to build the same small capability twice: count how many to-do items (`- [x]` and `- [ ]`) in a Markdown file are ticked and how many aren't. First as a one-tool MCP server, added with `claude mcp add`. Then as a CLI script (`todo-progress <file>`) with `--help` and JSON output, plus a minimal `~/.claude/skills/todo-progress/SKILL.md` (a name, a description, and three lines on how to run the script). Ask how far along you are with a to-do list of yours twice: once with only the MCP server enabled, and once with only the skill. Run `/context` after each and compare.
 
 ## If you have extra time
 

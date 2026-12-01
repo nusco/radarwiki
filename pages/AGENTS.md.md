@@ -3,7 +3,7 @@
 - **Radar edition:** November 2025
 - **Quadrant:** Techniques
 - **Ring:** Trial
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you've done Level 1 of [[Context engineering]], so you know why what's always in the context matters.
@@ -28,7 +28,7 @@ Write a short, handwritten AGENTS.md, and check that your agent loads it.
 
 - [ ] **~15 min** · Read: [Writing a good AGENTS.md](https://www.philschmid.de/writing-good-agents) (Philipp Schmid, Feb 2026, ~4 min) — a terse guide based on research and practice. Include only what the agent can't infer, leave out codebase overviews and style rules, and don't generate the file with `/init`.
 - [ ] **~15 min** · Read: [AGENTS.md in Claude Code](https://code.claude.com/docs/en/memory#agents-md) (Claude Code docs, ~5 min for these sections) — read "When Claude Code reads AGENTS.md" and "Share one file with other coding tools". It explains how AGENTS.md and `CLAUDE.md` coexist: Claude Code falls back to AGENTS.md only when there's no `CLAUDE.md`, or you can import AGENTS.md with `@AGENTS.md`.
-- [ ] **~30 min** · **Do:** This repository has no `CLAUDE.md`, so write a root `AGENTS.md` for it by hand. Keep it under ~30 lines, and include only what an agent couldn't work out by itself. For example: plans go in `pages/` and come from the skills in `skills/`, the files in `Thoughtworks Radar/` come from the download script and shouldn't be edited by hand, and files get deleted with `trash`. Then start Claude Code here and run `/memory` to check that it loaded your file. You're done when an agent that has never seen the repository would make no mistakes it could easily avoid.
+- [ ] **~30 min** · **Do:** Pick a repository you work on that has no `CLAUDE.md`, and write a root `AGENTS.md` for it by hand. Keep it under ~30 lines, and include only what an agent couldn't work out by itself. For example: the commands that build and test it, which files are generated and shouldn't be edited by hand, and conventions that the code doesn't show. Then start Claude Code there and run `/memory` to check that it loaded your file. You're done when an agent that has never seen the repository would make no mistakes it could easily avoid.
 
 ## Level 3 — Does it actually help? (~30 min)
 
@@ -41,7 +41,7 @@ Keeping instruction files lean as they grow over time is covered in [[Agent inst
 
 ## If you have extra time
 
-- [ ] **~35 min** · Read: [Writing an effective AGENTS.md](https://aaif.io/blog/writing-an-effective-agents-md) (Steve Kearns, AAIF, Aug 2026, ~12 min) — the longest and most balanced guide. It has many examples from real repositories (Rails, VS Code, Kubo), a table that turns vague instructions into usable ones, and advice on when nested files are worth it. Read it if you maintain a larger repository than this one.
+- [ ] **~35 min** · Read: [Writing an effective AGENTS.md](https://aaif.io/blog/writing-an-effective-agents-md) (Steve Kearns, AAIF, Aug 2026, ~12 min) — the longest and most balanced guide. It has many examples from real repositories (Rails, VS Code, Kubo), a table that turns vague instructions into usable ones, and advice on when nested files are worth it. Read it if you maintain a large repository.
 - [ ] **~30 min** · Read: [Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md) (Kyle, HumanLayer, Nov 2025, <10 min) — the same advice applied to `CLAUDE.md`, with more on *why* agents ignore long instruction files. Schmid's guide in Level 2 builds on it.
 
 ## Wrap-up

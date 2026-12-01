@@ -3,10 +3,10 @@
 - **Radar edition:** April 2026
 - **Quadrant:** Techniques
 - **Ring:** Trial
-- **Updated:** 2026-11-24
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
-This plan assumes that you use non-trivial skills yourself: the ones that write these plans.
+This plan assumes that you already use non-trivial skills in your coding agent.
 
 ---
 
@@ -19,7 +19,7 @@ Anthropic introduced skills in October 2025 and published them as an open standa
 Explain what a skill is (a folder with a `SKILL.md`), and why *progressive disclosure* makes it cheap until it's needed.
 
 - [ ] **~5 min** · Read: [The Radar blip](https://www.thoughtworks.com/radar/techniques/agent-skills) (~2 min) — an open standard that spread fast, with a warning about third-party skills.
-- [ ] **~10 min** · **Do:** Open `skills/learning-plan/SKILL.md`, the skill that writes these plans. Notice the two parts: the frontmatter (a name and a description that the agent always sees), and the body (instructions that load only when the skill is used). Then look at `assets/page-template.md` in the same folder: a file the skill loads only when it needs it.
+- [ ] **~10 min** · **Do:** Open the `SKILL.md` of a non-trivial skill you use. Notice the two parts: the frontmatter (a name and a description that the agent always sees), and the body (instructions that load only when the skill is used). Then look at the other files in its folder, if it has any: files the skill loads only when it needs them.
 - [ ] **~30 min** · Read: [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) (Barry Zhang, Keith Lazuka and Mahesh Murag, Anthropic, Oct 2025, ~8 min) — the original post, by the people who designed skills. It explains why skills are folders, and the three levels of progressive disclosure: metadata, body, linked files.
 
 ## Level 2 — How to write a good one (~90 min)
@@ -28,7 +28,7 @@ Write a well-structured skill with scripts and references, and review one you al
 
 - [ ] **~10 min** · Skim: [The specification](https://agentskills.io/specification) (Agent Skills, ~4 min) — skim the frontmatter fields and the optional `scripts/`, `references/` and `assets/` folders. You'll use them in the exercise below.
 - [ ] **~30 min** · Read: [Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) (Anthropic docs, ~10 min for these sections) — read "Core principles", "Writing effective descriptions" and "Progressive disclosure patterns". It's the most concrete advice on what makes a skill work, especially how to write a description that triggers the skill.
-- [ ] **~50 min** · **Do:** Build a full `radar-progress` skill in `~/.claude/skills/radar-progress/` that answers "how far along am I with a Radar edition?" (Claude Code can help). If you did the exercise in [[MCP by default]], start from the minimal skill you wrote there. Otherwise, start from scratch. Put the script that counts ticked and unticked items in `Thoughtworks Radar/<volume>-thoughtworks-radar-<edition>.md` into `scripts/`, and add a `references/` file that describes the Radar file format. Write the description so that it says *when* to use the skill, and check that it triggers when you ask a plain-language question. Then review `learning-plan` against the best practices: does its description say when to use it, and does it load anything that it rarely needs?
+- [ ] **~50 min** · **Do:** Build a full `todo-progress` skill in `~/.claude/skills/todo-progress/` that answers "how far along am I with this to-do list?" for a Markdown file (Claude Code can help). If you did the exercise in [[MCP by default]], start from the minimal skill you wrote there. Otherwise, start from scratch. Put the script that counts ticked and unticked to-do items into `scripts/`, and add a `references/` file that describes the to-do syntax it understands. Write the description so that it says *when* to use the skill, and check that it triggers when you ask a plain-language question. Then review the skill you opened in Level 1 against the best practices: does its description say when to use it, and does it load anything that it rarely needs?
 
 ## Level 3 — The risks of other people's skills (~60 min)
 
@@ -40,12 +40,12 @@ Know why you shouldn't install other people's skills without reading them, and w
 ## If you have extra time
 
 - [ ] **~45 min** · Watch: [Don't Build Agents, Build Skills Instead](https://www.ai.engineer/talks/CEvIs9y1uog-agent-skills) (Barry Zhang and Mahesh Murag, Anthropic, AI Engineer Code 2025, 16 min) — the case for skills as packaged expertise, and how they relate to MCP.
-- [ ] **~1 hour** · Watch: [Building Great Agent Skills: The Missing Manual](https://www.ai.engineer/talks/UNzCG3lw6O0-building-great-agent-skills) (Matt Pocock, AI Engineer World's Fair 2026, 21 min) — a practitioner's way to judge a skill: who should invoke it (the model or you), separating steps from references, steering with wording, and pruning instructions that do nothing. It picks up where the best practices leave off, and it's a good lens for reviewing `learning-plan`.
+- [ ] **~1 hour** · Watch: [Building Great Agent Skills: The Missing Manual](https://www.ai.engineer/talks/UNzCG3lw6O0-building-great-agent-skills) (Matt Pocock, AI Engineer World's Fair 2026, 21 min) — a practitioner's way to judge a skill: who should invoke it (the model or you), separating steps from references, steering with wording, and pruning instructions that do nothing. It picks up where the best practices leave off, and it's a good lens for reviewing your own skills.
 - [ ] **~30 min** · Read: [Evaluating skill output quality](https://agentskills.io/skill-creation/evaluating-skills) (Agent Skills, ~10 min) — cited by the blip. It shows how to tell whether a skill actually helps: run test cases with and without the skill, and grade the outputs.
 
 ## Wrap-up
 
-This plan covers it for a generalist. Since you already maintain skills, the best way to go deeper is to keep improving `learning-plan`, perhaps with the skill-creator's evals, rather than to study more.
+This plan covers it for a generalist. The best way to go deeper is to keep improving the skills you use, perhaps with the skill-creator's evals, rather than to study more.
 
 ## Review the blip
 

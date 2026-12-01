@@ -23,7 +23,7 @@ Explain why coding agents benefit from working with symbols (functions, classes,
 
 Know that Serena's tools run on language servers, the same Language Server Protocol (LSP) that gives your editor "go to definition", and try LSP-based code intelligence yourself.
 
-- [ ] **~20 min** · Skim: [Code intelligence plugins](https://code.claude.com/docs/en/plugins/code-intelligence) (Claude Code docs, ~7 min) — Claude Code's built-in way to give the agent a language server. Serena does the same through MCP. Skim the page, then install the Python plugin and ask Claude Code to find every caller of a function in `Thoughtworks Radar/download-script/radar_to_todo.py`.
+- [ ] **~20 min** · Skim: [Code intelligence plugins](https://code.claude.com/docs/en/plugins/code-intelligence) (Claude Code docs, ~7 min) — Claude Code's built-in way to give the agent a language server. Serena does the same through MCP. Skim the page, then install the Python plugin and ask Claude Code to find every caller of a function in a Python project you know.
 
 ## Level 3 — From a tool to a technique (~10 min)
 

@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Techniques
 - **Ring:** Trial
-- **Updated:** 2026-11-25
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -19,11 +19,11 @@ A team keeps its knowledge in linked plain-text files, and an agent does the upk
 - [ ] **~5 min** · Read: [The Radar blip](https://www.thoughtworks.com/radar/techniques/agent-maintained-knowledge-bases) (~2 min) — note the warning: turning a personal wiki into an organization's knowledge base takes more than pointing an agent at a folder.
 - [ ] **~25 min** · Read: [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (Andrej Karpathy, Apr 2026, ~7 min) — the idea file the blip links to. Its three layers are the core of the pattern: raw sources the agent never changes, a wiki the agent maintains, and a schema that tells the agent how. Read the gist itself, and skip the comments, which are mostly people promoting their own versions.
 
-## Level 2 — Look at a working one (~30 min)
+## Level 2 — Map one out (~30 min)
 
-See the pattern in a real knowledge base, and think through what changes for a team.
+Apply the pattern to a knowledge base of your own, and think through what changes for a team.
 
-- [ ] **~30 min** · **Do:** You're reading one. RadarWiki is an agent-maintained knowledge base: open its repository and map it onto Karpathy's three layers. The `Thoughtworks Radar` folder is the raw sources, `pages` is the wiki, and `skills` is the schema. Then imagine that ten people on a team share it. Write down three things that would go wrong first (for example, two people asking the agent to change the same page in different directions), and one rule you'd add to the schema for each.
+- [ ] **~30 min** · **Do:** Pick a knowledge base that you or your agent maintain, or sketch one for a topic you follow, and map it onto Karpathy's three layers: which files are the raw sources, which are the wiki, and which are the schema. Then imagine that ten people on a team share it. Write down three things that would go wrong first (for example, two people asking the agent to change the same page in different directions), and one rule you'd add to the schema for each.
 
 Keeping a knowledge base from growing into unread AI-generated documentation is covered in [[AI-driven documentation sprawl]].
 

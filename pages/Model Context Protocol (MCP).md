@@ -3,7 +3,7 @@
 - **Radar edition:** November 2025
 - **Quadrant:** Platforms
 - **Ring:** Trial
-- **Updated:** 2026-11-24
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you use Claude Code (or a similar agent) and can read and write a little Python.
@@ -36,7 +36,7 @@ Write a small MCP server, test it on its own, and use it from your agent.
 
 - [ ] **~45 min** · Read: [Build an MCP server](https://modelcontextprotocol.io/docs/develop/build-server) (MCP docs, ~10 min for the Python version) — the official quickstart. Follow the Python version.
 - [ ] **~15 min** · Skim: [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) (MCP docs, ~5 min) — a tool to call your server by hand, with no LLM in between. Skim the page, then launch the Inspector and click around for a few minutes. You'll use it properly in the exercise below.
-- [ ] **~65 min** · **Do:** Write a `radar-progress` MCP server with one tool. The tool takes a Radar edition (for example `2025-november`) and returns how many items in `Thoughtworks Radar/<volume>-thoughtworks-radar-<edition>.md` are ticked and how many aren't. Call it with the Inspector first. Then add it to Claude Code with `claude mcp add` and ask, in plain words, "how far along am I with the November 2025 Radar?"
+- [ ] **~65 min** · **Do:** Write a `todo-progress` MCP server with one tool. The tool takes the path of a Markdown file and returns how many of its to-do items (`- [x]` and `- [ ]`) are ticked and how many aren't. Call it with the Inspector first. Then add it to Claude Code with `claude mcp add` and ask, in plain words, how far along you are with a to-do list of yours.
 - FastMCP, the framework the Radar mentions, is covered in [[FastMCP]]. The official Python SDK's high-level API grew out of it.
 
 ## Level 4 — Use it safely (~80 min)
@@ -51,7 +51,7 @@ Understand why the Radar says to apply scrutiny, and know how to check the serve
 ### Checking what you install
 
 - [ ] **~15 min** · Read: [Introducing the MCP Registry](https://blog.modelcontextprotocol.io/posts/2025-09-08-mcp-registry-preview/) (David Soria Parra and others, official MCP blog, Sep 2025, ~4 min) — linked from the blip. The official catalog of public MCP servers, launched in preview. Notice what it checks (who published a server) and what it leaves to others (whether the server is safe).
-- [ ] **~35 min** · **Do:** Run `claude mcp list` to see which servers you have. Besides your new `radar-progress` server, the list may include connectors from your claude.ai account. Pick one server you didn't write, or `radar-progress` if it's the only one, and skim a handful of its tool descriptions in the `/mcp` menu as an attacker would: a description that tells the model what to *do*, rather than what the tool does, is a red flag. Then look up a well-known server in the registry (for example, `curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=filesystem"`). Is it there, and does its namespace match the people you think wrote it?
+- [ ] **~35 min** · **Do:** Run `claude mcp list` to see which servers you have. Besides your new `todo-progress` server, the list may include connectors from your claude.ai account. Pick one server you didn't write, or `todo-progress` if it's the only one, and skim a handful of its tool descriptions in the `/mcp` menu as an attacker would: a description that tells the model what to *do*, rather than what the tool does, is a red flag. Then look up a well-known server in the registry (for example, `curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=filesystem"`). Is it there, and does its namespace match the people you think wrote it?
   - Mapping the trifecta across your whole setup is covered in [[Toxic flow analysis for AI]], and automated scanning in [[Agent Scan]].
 
 ## If you have extra time

@@ -24,7 +24,7 @@ Add a layer on top of the text diff: an LLM that reports what changed in meaning
 
 Write a semantic review skill, and test it on a real document change.
 
-- [ ] **~35 min** · **Do:** Write a small skill that compares two versions of a document (for example, `git diff` of a Markdown file), and reports only changes in meaning, in four lists: facts changed, scope changed, acceptance criteria changed, and new contradictions. Test it on a page of this wiki or a spec of yours: ask your agent to "improve the wording" of it, then run the skill on the result. Did the rewording change any meaning? Would you have noticed in the plain diff?
+- [ ] **~35 min** · **Do:** Write a small skill that compares two versions of a document (for example, `git diff` of a Markdown file), and reports only changes in meaning, in four lists: facts changed, scope changed, acceptance criteria changed, and new contradictions. Test it on a document of yours, such as a spec: ask your agent to "improve the wording" of it, then run the skill on the result. Did the rewording change any meaning? Would you have noticed in the plain diff?
 
 ## Wrap-up
 

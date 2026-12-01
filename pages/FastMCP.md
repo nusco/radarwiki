@@ -3,7 +3,7 @@
 - **Radar edition:** November 2025
 - **Quadrant:** Languages & Frameworks
 - **Ring:** Trial
-- **Updated:** 2026-11-24
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know what MCP tools and resources are, from [[Model Context Protocol (MCP)]], and can read a little Python.
@@ -27,7 +27,7 @@ Explain the difference between the "FastMCP" inside the official SDK and the sta
 Use standalone FastMCP features that the SDK doesn't have, starting with its Python client.
 
 - [ ] **~15 min** · Read: [Quickstart](https://gofastmcp.com/getting-started/quickstart) (FastMCP docs, ~5 min) — servers, and the Python `Client` for calling them.
-- [ ] **~45 min** · **Do:** Write a small server with standalone FastMCP (Claude Code can help). Give it one tool that takes a Radar edition (for example `2025-november`) and returns how many items in `Thoughtworks Radar/<volume>-thoughtworks-radar-<edition>.md` are ticked and how many aren't, and one resource that lists the available editions. Then write a small Python script that uses FastMCP's `Client` to read the resource and call the tool, with no LLM involved.
+- [ ] **~45 min** · **Do:** Write a small server with standalone FastMCP (Claude Code can help). Give it one tool that takes the path of a Markdown file and returns how many of its to-do items (`- [x]` and `- [ ]`) are ticked and how many aren't, and one resource that lists the Markdown files in a folder you choose. Then write a small Python script that uses FastMCP's `Client` to read the resource and call the tool, with no LLM involved.
 
 ## If you have extra time
 

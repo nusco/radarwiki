@@ -3,7 +3,7 @@
 - **Radar edition:** November 2025
 - **Quadrant:** Platforms
 - **Ring:** Assess
-- **Updated:** 2026-11-24
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you know MCP, from [[Model Context Protocol (MCP)]].
@@ -33,7 +33,7 @@ Know the main concepts (Agent Card, Task, Message, Part, Artifact) and how agent
 Practice thinking about what an agent exposes to other agents, compared with what it keeps as its own tools.
 
 - [ ] **~15 min** · Read: [Agent Discovery](https://a2a-protocol.org/latest/topics/agent-discovery/) (A2A docs, ~4 min) — start with "The Role of the Agent Card", which lists what a card contains. Then read the three ways other agents find a card: a well-known URL, a curated registry, or direct configuration.
-- [ ] **~30 min** · **Do:** Write the Agent Card (JSON) for an imagined "Radar study buddy" agent that other agents could ask to make or check learning plans. Choose its skills. Then sort its capabilities: which ones would be A2A skills that other agents see, and which would be internal MCP tools or Agent Skills, such as a script that counts your progress through a Radar edition, or the `learning-plan` skill?
+- [ ] **~30 min** · **Do:** Write the Agent Card (JSON) for an imagined "Radar study buddy" agent that other agents could ask to make or check learning plans. Choose its skills. Then sort its capabilities: which ones would be A2A skills that other agents see, and which would be internal MCP tools or Agent Skills, such as a script that counts how much of a plan the learner has ticked off, or a skill with the rules for writing a plan?
 
 ## If you have extra time
 

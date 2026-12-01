@@ -3,7 +3,7 @@
 - **Radar edition:** April 2026 and November 2026
 - **Quadrant:** Tools
 - **Ring:** Trial
-- **Updated:** 2026-11-24
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 This plan assumes that you use a coding agent such as Claude Code every day, and you know the basics of [[Agent Skills]] and [[Model Context Protocol (MCP)]].
@@ -21,7 +21,7 @@ Pi moved from Assess to Trial in November 2026, mostly because other tools now r
 Run Pi and see how little it ships with.
 
 - [ ] **~5 min** · Read: [The Radar blip](https://www.thoughtworks.com/radar/tools/pi) (~2 min). Read both versions: April 2026 (Assess) and November 2026 (Trial).
-- [ ] **~15 min** · **Do:** Follow [pi.dev](https://pi.dev/)'s instructions to install Pi and connect a model you have access to. In this repo, ask it to explain `Thoughtworks Radar/download-script/radar_to_todo.py`. Done when you've noticed what's missing compared with your usual agent: no permission prompts, no plan mode, no to-do list.
+- [ ] **~15 min** · **Do:** Follow [pi.dev](https://pi.dev/)'s instructions to install Pi and connect a model you have access to. In a repository you know, ask it to explain one of its scripts. Done when you've noticed what's missing compared with your usual agent: no permission prompts, no plan mode, no to-do list.
 
 ## Level 2 — Why so little (~30 min)
 

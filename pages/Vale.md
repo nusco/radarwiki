@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Tools
 - **Ring:** Assess
-- **Updated:** 2026-11-26
+- **Updated:** 2026-11-30
 - **Status:** #undone
 
 ---
@@ -22,7 +22,7 @@ A linter for writing: style rules as code, checked automatically.
 ## Level 2 — Lint some prose (~35 min)
 
 - [ ] **~10 min** · Read: [Quickstart](https://docs.vale.sh/topics/quickstart) (Vale docs, ~4 min) — install, configure `.vale.ini`, sync a style package, and run it.
-- [ ] **~25 min** · **Do:** Set up Vale on a folder of Markdown, such as this wiki's `pages`, with one of the packaged styles (Google or Microsoft). Add the [vale-ai-tells](https://github.com/tbhb/vale-ai-tells) package, which flags phrasing typical of AI text. Run it, and look at which warnings are useful and which are noise. Then ask your agent to fix one page using Vale's output, and check the result.
+- [ ] **~25 min** · **Do:** Set up Vale on a folder of Markdown, such as a project's docs or your notes, with one of the packaged styles (Google or Microsoft). Add the [vale-ai-tells](https://github.com/tbhb/vale-ai-tells) package, which flags phrasing typical of AI text. Run it, and look at which warnings are useful and which are noise. Then ask your agent to fix one page using Vale's output, and check the result.
 
 ## Wrap-up
 

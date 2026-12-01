@@ -77,7 +77,7 @@ The levels are the core of the plan.
 ### Activities
 
 - **Read, Watch or Skim?** A page that explains concepts or walks through an example is a **Read**. A page that mostly describes a tool, such as an overview or a reference of options, is a **Skim**: the learner skims it, tries the tool for a few minutes, and gets real practice in a later **Do**. Never ask the learner to skim dense conceptual material, such as a list of vulnerabilities or a spec that assumes background knowledge. Make it a **Read** that fits the level and the learner's background, or leave it out (and, if it matters, point to it in the wrap-up).
-- **Do** exercises go only where practice fits the level. Each ends with something concrete to produce, compare or decide, so the learner knows when it's done, and builds on earlier exercises.
+- **Do** exercises go only where practice fits the level. Each ends with something concrete to produce, compare or decide, so the learner knows when it's done, and builds on earlier exercises. It never uses the wiki's own repository as its material: see "Pages don't depend on the wiki itself" in `radarwiki`.
 - For each resource, say why you picked it, and how to use it.
 
 ### Resources

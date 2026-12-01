@@ -45,27 +45,6 @@ Are they interested in fixing these, or should we live with them?
 
 ### My Backlog
 
-**RadarWiki-Agnostic Wiki Content**
-
-As a Learner
-I want pages that don't depend on the RadarWiki project itself
-So that they keep working in isolation or when the wiki changes.
-
-- [ ] No content/page relies on the wiki's own repo: its folders, files, skills, templates, scripts or configuration. Examples of what was wrong:
-  * "This repository has no `CLAUDE.md`" (AGENTS.md)
-  * "count the ticked items in `Thoughtworks Radar/<volume>-thoughtworks-radar-<edition>.md`" (MCP, MCP by default, FastMCP, Agent Skills)
-  * "open `skills/learning-plan/SKILL.md`" (Agent Skills)
-  * "explain `radar_to_todo.py`" (Pi, Serena)
-  * "map RadarWiki's folders onto Karpathy's layers" (Agent-maintained knowledge bases)
-
-- [ ] This holds for every part of a page, not only exercises: prerequisites ("the skills that write these plans"), resource notes ("a good lens for reviewing `learning-plan`"), wrap-ups ("keep improving `learning-plan`"), and examples inside exercises (the A2A plan's Agent Card that named the `learning-plan` skill).
-
-- [ ] Exercises use the Learner's own projects ("a repository you know well"), or a setup that the exercise describes in full (such as a `todo-progress` tool that counts the to-do items in any Markdown file).
-
-- [ ] Links between pages (`[[Agent Skills]]`) and exercises that build on another page's exercise are fine: that's the wiki working as a wiki, not a dependency on its structure. It's just the pages' content that shouldn't depend on the project's structure.
-
-- [ ] The rule applies to new pages, and to the existing pages under the usual rules: ticks are preserved, and completed pages are changed only after asking.
-
 **Manage homonymous blips**
 
 As a learner, I want to distinguish different blips that have the same name, to avoid confusing different topics.
