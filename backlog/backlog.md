@@ -127,6 +127,13 @@ As a learner, I want updated Blips to be consistent in the Wiki, so that I avoid
 - [ ] Edition lists already in existing learning plans stay as they are, even if the website disagrees with them (for example, the plans that list MCP as "Apr 2025, Nov 2025"). New or updated text follows the website.
 - [ ] Blips that the Radar lists as separate stay separate, even if they seem to be the same topic (see "Manage aliased blips").
 
+**Normalize the Caution Ring**
+As a learner, I want every page to name the Hold/Caution ring the same way, so that the wiki is consistent and I can search it by ring.
+- [ ] The **Ring** field of every page that's in the Hold/Caution ring says "Caution", with nothing else (no "Hold", no "Caution (formerly Hold)").
+- [ ] The template's **Ring** placeholder no longer suggests writing "(formerly "Hold")" in the field, so new pages come out right.
+- [ ] Only the **Ring** field changes. Text that tells history, such as "the Radar moved them to Hold" in a current state paragraph, stays as it is.
+- [ ] Ticks and **Status** stay as they are. The pages known today are `Naive API-to-MCP conversion.md` ("Hold", and the page is complete, so the radarwiki skill says to ask first) and `AI-accelerated shadow IT.md` ("Caution (formerly Hold)").
+
 **Manage aliased blips**
 As a learner, I want to tell the maintainer that two blips are aliases of each other, so that I can resolve the redundancy (_somehow_).
 - [ ] We should decide how discovery (when possible), notification and the fix happen. The canonical case is https://www.thoughtworks.com/radar/tools/mcp-scan that became https://www.thoughtworks.com/radar/tools/agent-scan, so two separate blips (both still living) but one actual topic. Arguably, the old name's plan should point to the new name's plan, or some other wiki-ish solution.
