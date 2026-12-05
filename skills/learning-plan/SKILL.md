@@ -1,16 +1,16 @@
 ---
 name: learning-plan
-description: How to write one learning plan, a self-study page organized in progressive levels, for a Thoughtworks Technology Radar blip (30' to a weekend), with curated videos and articles. It covers the whole procedure, from finding the blip to the finished page, what goes in each section, and the learner's learning preferences. Use when the user asks for a learning plan, study plan, or how to learn a Radar blip or technical topic quickly.
-argument-hint: "[topic] [time budget]"
+description: How to write a self-study wiki page for a Thoughtworks Technology Radar blip. This skill covers the procedure, from finding the blip to the finished page, how to structure the plan, and the learner's customizable preferences. Use when the user asks for a learning plan, course, study plan, or similar about a Radar blip.
+argument-hint: "[blip] [time budget]"
 ---
 
 # Learning plan
 
-Create a self-study plan for the Thoughtworks Technology Radar blip on: $TOPIC, with a specific $TIME_BUDGET
+Create a self-study plan for the Thoughtworks Technology Radar blip on: $BLIP, with a specific $TIME_BUDGET
 
-The $TOPIC can be a literal topic ("Zero trust architecture") or a URL referring to it (https://www.thoughtworks.com/radar/techniques/zero-trust-architecture).
+The $BLIP can be a blip name ("Zero trust architecture"), a blip name paraphrased ("0 trust arch.") or a blip URL (https://www.thoughtworks.com/radar/techniques/zero-trust-architecture).
 
-**Follow the `radarwiki` skill first.** [`radarwiki`](../radarwiki/SKILL.md) holds the rules for every page in the wiki: keeping up with the Radar, naming and links, the wiki rules, maintaining existing pages, and research integrity. Read it before you write or change a plan. This skill only adds what's specific to learning plans.
+**Follow the `radarwiki` skill first.** Learning plans are pages in RadarWiki. Before you write or change a plan, read the [`radarwiki` skill](../radarwiki/SKILL.md). It explains how to keep up with the Radar, maintain existing pages, integrity rules, and other wiki-level rules. This skill only adds what's specific to learning plans.
 
 ## The template
 
@@ -25,7 +25,7 @@ The $TOPIC can be a literal topic ("Zero trust architecture") or a URL referring
 
 1. **Find the blip.** If the learner gave the blip's URL, that's the blip. Otherwise, look for it in the `Thoughtworks Radar` folder. A blip can use a different name for the topic (for example, Grafana Agent is in the Radar as Grafana Alloy), so match the topic, not just the name. But if the Radar has a blip under the name the learner used, that's the blip, even if another blip seems to cover the same topic: blips that the Radar lists separately stay separate. Every topic should have a blip, so if you can't find one, something is wrong: maybe the learner misspelled the topic, or the folder is missing an edition. Don't write the plan. Tell the learner that you found no blip, and list any close matches in the folder.
 
-2. **Pin down the inputs.** Get the topic and time budget from the arguments. If the budget is missing, choose one with the rules on [default length](#default-length). If the learner gave a budget that seems inappropriate (too long for an obsolete topic, or too short for an important one), supersede it with your own estimate. If the learner's background is unclear, assume one instead of asking. State these choices in the plan, as [Prerequisites and time budget](#prerequisites-and-time-budget) says, so the learner can push back.
+2. **Pin down the inputs.** Get the blip and time budget from the arguments. If the budget is missing, choose one with the rules on [default length](#default-length). If the learner gave a budget that seems inappropriate (too long for an obsolete topic, or too short for an important one), supersede it with your own estimate. If the learner's background is unclear, assume one instead of asking. State these choices in the plan, as [Prerequisites and time budget](#prerequisites-and-time-budget) says, so the learner can push back.
 
 3. **Cover what the blip highlights.** List everything the blip explicitly mentions or links to: concepts, tools, criticisms, related specs. Each one must end up in the plan: in a level, in "If you have extra time", in the wrap-up, or in the "Related blips" section if the blip's page lists it as a related blip. Skip one only for a clear reason, such as time or scope, duplicated information, or obsolescence, and state that reason in one line in the plan, so the learner knows it was a choice and not an oversight.
 
@@ -35,7 +35,7 @@ The $TOPIC can be a literal topic ("Zero trust architecture") or a URL referring
 
 ## Writing rules
 
-- **Keep the plan scannable.** It goes from a few lines to a screenful of text for a weekend-long plan.
+- **Keep the plan scannable.** It goes from a few lines to a screenful of text for a plan of a few hours.
 - **Keep generated text small, and set it apart.** Write your own text only where it helps the plan read well: a theme line, the prerequisites, an exercise brief, a one-line pointer. Keep it short, and never format it like a resource: only human-made content gets a **Read**, **Watch** or **Skim** label and a link with author and date.
 - **Every activity is a to-do item**, so the learner can tick it off: resources, exercises, "If you have extra time" items, and the "Review the blip" item. Related blips are plain list items: they're pointers, not tasks, so the learner never has to come back to a finished plan to check them off.
 - **Don't hedge.** Every activity should leave the learner knowing what to do next. Options are fine, such as an optional extra resource or an alternative exercise, as long as the plan gives the learner the means to choose: what each option offers that the other doesn't, who or what situation it suits, and how long it takes. If the learner could only make the choice by trying every option first, make it for them. For example, don't mention an alternative resource with a vague caveat ("the blip links to another article, but it's partly paywalled"). Decide where it belongs (in a level, in "If you have extra time", or left out with a reason) and say what it adds.
@@ -122,6 +122,7 @@ If the blip's page lists no related blips, as many older pages don't, pick them 
 
 ### Default length
 
+- Learning plans generally last 30' to a few hours, or maybe even less for blips that are narrow-scoped or obsolete.
 - The learner's goal is to become an up-to-date **generalist**: to understand the current state of technology and how it got here, not to master each topic. All plans together form one larger curriculum. So, when you choose or suggest a time budget, base it on how relevant the topic is to that general understanding, not on how broad the topic is. A niche tool can get 30'–60' even if it has a lot of features. A subtopic usually gets less time than its parent topic. For example, if "Model Context Protocol (MCP)" takes 6 hours, then FastMCP (a framework for MCP) might get two hours, and a single MCP server such as Context7 might get one or less. This is a guideline, not a hard rule: a subtopic can get more time when it's more relevant than its parent. Judge each case, and when you depart from the guideline, say why in the time budget line.
 - Relevance means relevance **today**, not when the topic was hot. Before choosing a budget, check which Radar editions in the `Thoughtworks Radar` folder list the topic, and how it has fared since:
   - If the topic appears in one of the recent editions, it's probably current: give it the full time its relevance deserves.
