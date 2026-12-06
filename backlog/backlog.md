@@ -172,6 +172,43 @@ Wikimaster: "I can't listen to audio. What I can do is check timings from text:
   
   The one case I can't check is an episode with no chapters and no transcript. There I could only give the total length."
 
+**Browse Pages by Metadata**
+As a learner, I want to browse and filter the pages by their metadata (quadrant, ring, edition, status), so that I can find my way around even when the wiki has thousands of pages in one folder.
+- [ ] Every page's metadata (blip, time, Radar edition, quadrant, ring, updated, status) is in YAML frontmatter, not in bullet points in the page body. The template and the existing pages follow the new format, and ticks stay as they are.
+- [ ] The repo has a few Obsidian Bases views (`.base` files) over the pages, such as "Tools in Trial", "Pages in progress" or "New in November 2026". They stay correct as rings and statuses change, because no file moves.
+- [ ] The README mentions the views.
+- [ ] TO DECIDE: which views to ship, and where the `.base` files live.
+- [ ] Notes for refinement:
+  - This makes the wiki more useful outside Obsidian too. YAML frontmatter is a widely supported standard: GitHub shows it as a table at the top of the file, and anyone can grep or script against it. The `.base` files are an Obsidian bonus that other tools just ignore.
+  - The Bases core plugin is already enabled in `.obsidian/core-plugins.json`.
+  - Bases can probably filter on the `#undone` tag as it is, but ring, quadrant and edition need properties.
+  - Completed pages: the skill says to ask before changing them. Moving metadata to frontmatter changes no content and no ticks, so check with the learner whether it counts.
+  - Overlaps with PM-6 (Dashboard), which already says "Bases or Dataview, in a separate Obsidian-only file", and with WL-4, which wants aliases in the frontmatter. "Visualize as Obsidian graph" colors by status tag, so check that it still works if Status becomes a property.
+  - Do this before "Organize Pages in Folders" and "Theme Index Pages": it makes them cheaper, and it may make folders unnecessary.
+
+**Organize Pages in Folders**
+As a learner, I want the pages split into subfolders, so that I can explore the wiki by hand, in Obsidian or in any other tool.
+- [ ] TO DECIDE: whether to do this at all. Thousands of files in one folder are hard to browse, but "Browse Pages by Metadata" may be enough.
+- [ ] TO DECIDE: what decides a page's folder.
+- [ ] TO DECIDE: the link format.
+- [ ] Notes for refinement:
+  - Folders wouldn't break the links in Obsidian. Obsidian finds `[[Beads]]` by file name, whatever folder the file is in, as long as the name is unique, and the naming rules already make every topic's file name unique. Obsidian also updates links when you move a file.
+  - But folders hurt portability. `[[Beads]]` is already Obsidian syntax (GitHub shows it as plain text), and today a reader without Obsidian can still follow a link by hand, because every page is at `pages/<name>.md`. With subfolders, that reader has to search for the file. The flat folder is what keeps the wiki readable outside Obsidian.
+  - A file can live in only one folder, but a topic has several facets. The ones you'd most want to sort by, ring and status, change all the time, so folders by ring would mean moving files every edition, which makes noisy diffs. Quadrant is the only fairly stable choice, and even a quadrant can occasionally change (litellm moved). Four folders of about 1,000 files each doesn't help much.
+  - Sort by something that never changes: the edition where a blip first appeared (`pages/2010/`, `pages/2026/` and so on). That also gives a "by hand" reader a timeline to browse.
+  - Switch to relative Markdown links (`[Beads](../2026/Beads.md)`). Obsidian can write these instead of wiki links (Settings → Files and links). They work on GitHub and in any editor, so folders stop hurting portability. The cost: moving a file means updating every link to it. Obsidian does that automatically, but agents and other editors don't. It would also be the biggest migration of the three ideas (with "Browse Pages by Metadata" and "Theme Index Pages").
+  - The link format decides whether folders are cheap or costly, so decide on it first.
+  - Affects the "Naming and links" and "Structural links" rules in the radarwiki skill, the WL epic (stubs created by clicking a missing link land in Obsidian's default folder), and "Manage homonymous blips".
+
+**Theme Index Pages**
+As a learner, I want hand-written index pages that group related topics by theme, so that I can follow a curated path through the wiki.
+- [ ] Index pages cover themes that no metadata property describes, like "Securing coding agents" or "The MCP ecosystem".
+- [ ] TO DECIDE: when to start (once there are enough pages to group), where the index pages live, and who proposes and maintains them (the learner, the Wikimaster, or both).
+- [ ] Notes for refinement:
+  - An index by quadrant, ring or edition would duplicate a Bases view (see "Browse Pages by Metadata"), and it would go stale unless something regenerates it. Hand-written indexes are worth it for curated themes.
+  - Index pages are plain Markdown, so they work for everyone, in or out of Obsidian.
+  - The radarwiki skill already plans for an index file ("Structural links go to pages, not sources"), with a hypothetical `Index.md` as its example.
+
 ## Epic: Wiki linking
 _TODO: generated. select and roll into the general backlog_
 
