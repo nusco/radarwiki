@@ -191,6 +191,7 @@ As a learner, I want the pages split into subfolders, so that I can explore the 
 - [ ] TO DECIDE: whether to do this at all. Thousands of files in one folder are hard to browse, but "Browse Pages by Metadata" may be enough.
 - [ ] TO DECIDE: what decides a page's folder.
 - [ ] TO DECIDE: the link format.
+- [ ] Note: best files organization might be by year
 - [ ] Notes for refinement:
   - Folders wouldn't break the links in Obsidian. Obsidian finds `[[Beads]]` by file name, whatever folder the file is in, as long as the name is unique, and the naming rules already make every topic's file name unique. Obsidian also updates links when you move a file.
   - But folders hurt portability. `[[Beads]]` is already Obsidian syntax (GitHub shows it as plain text), and today a reader without Obsidian can still follow a link by hand, because every page is at `pages/<name>.md`. With subfolders, that reader has to search for the file. The flat folder is what keeps the wiki readable outside Obsidian.
