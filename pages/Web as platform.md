@@ -3,7 +3,7 @@
 - **Radar edition:** January 2010 to January 2011 (four editions)
 - **Quadrant:** Techniques
 - **Ring:** Adopt
-- **Updated:** 2026-12-02
+- **Updated:** 2026-12-07
 - **Status:** #undone
 
 This plan assumes that you've called or built an HTTP API.
@@ -27,15 +27,11 @@ Tell how much of the web an API really uses.
 - [ ] **~30 min** · Read: [Richardson Maturity Model](https://www.martinfowler.com/articles/richardsonMaturityModel.html) (Martin Fowler, Mar 2010, ~10 min) — written at the time of the blip: the steps from "HTTP as a tunnel" to resources, HTTP verbs, and finally hypermedia controls, with a worked example.
 - [ ] **~20 min** · **Do:** Pick two HTTP APIs that you use, such as a public API and one from your own work. Place each on the model's levels, with an example request as evidence. Done when you can say what each API would gain, or lose, by moving up one level.
 
-## If you have extra time
-
-- [ ] **~2.5 hours** · Watch: [Jim Webber on "Guerilla SOA"](https://www.infoq.com/presentations/webber-guerilla-soa/) (Jim Webber, QCon, Jan 2008, 53 min) — a funny talk by a Thoughtworker from the blip's time, against the enterprise service bus and for lightweight integration. Watch it to understand what the web was being proposed as an alternative to.
-
 ## Wrap-up
 
-This plan covers it. The blip's view of the web led straight to [[Microservices]], which have their own blip.
+This plan covers it. The blip's view of the web led straight to [[Microservices]], which have their own blip. What the web was proposed as an alternative to, the enterprise service bus, is in [[ESB]].
 
-**Left out from the blip:** AtomPub, which the January 2011 version lists. It's an almost forgotten publishing protocol. OAuth is still everywhere, but it's a security topic of its own.
+**Left out from the blip:** AtomPub, which the January 2011 version lists. It's an almost forgotten publishing protocol. OAuth is still everywhere, but it's a security topic of its own, covered in [[OAuth]].
 
 ## Review the blip
 

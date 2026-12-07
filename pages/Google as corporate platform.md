@@ -3,7 +3,7 @@
 - **Radar edition:** January 2010 to August 2010 (three editions)
 - **Quadrant:** Platforms
 - **Ring:** Assess
-- **Updated:** 2026-12-02
+- **Updated:** 2026-12-07
 - **Status:** #undone
 
 Running a company on Google's tools is now ordinary, so this is a quick historical plan.
@@ -23,7 +23,7 @@ What Google offered companies in 2010, beyond search.
 
 ## Wrap-up
 
-This plan covers it. The cloud in general is in [[Cloud]], and Google's most famous failed collaboration tool of the time is in [[Google Wave]].
+This plan covers it. App Engine's story after its launch is in [[Google App Engine]]. The cloud in general is in [[Cloud]], and Google's most famous failed collaboration tool of the time is in [[Google Wave]].
 
 ## Review the blip
 

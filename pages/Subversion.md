@@ -3,7 +3,7 @@
 - **Radar edition:** January 2010 to July 2011 (five editions)
 - **Quadrant:** Tools
 - **Ring:** Adopt
-- **Updated:** 2026-12-02
+- **Updated:** 2026-12-07
 - **Status:** #undone
 
 Few teams still choose Subversion, so this is a quick historical plan.
@@ -25,7 +25,7 @@ How centralized version control works, and why Git users find it strange.
 
 This plan covers it. The story of the tools that replaced Subversion is in [[Distributed version control]].
 
-**Left out from the blip:** GitHub, which the July 2011 version introduces. It's covered in [[Distributed version control]].
+**Left out from the blip:** GitHub, which the July 2011 version introduces. It's covered in [[GitHub]].
 
 ## Review the blip
 
