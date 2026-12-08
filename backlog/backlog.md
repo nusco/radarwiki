@@ -21,8 +21,9 @@ Unlike AI-generated courses, the plans in RadarWiki point to material created by
 
 ## Personas
 
-_The Wikimaster_: An agent that maintains the wiki.
-_The Learner_: A human that uses the wiki to study.
+- The _Maintainer:_ the human maintaining the project (currently Paolo);
+- The _Wikimaster:_ you, the agent reading this;
+- The _Learner_: a human using the wiki to learn stuff (Paolo or someone else)
 
 ### Principles
 
