@@ -24,7 +24,7 @@ Why the Radar recommended moving from Web Forms to MVC.
 
 ## Wrap-up
 
-This plan covers it. If you work with .NET today, the modern framework is covered in [[.NET Core]].
+This plan covers it. If you work with .NET today, the modern framework is covered in [[dotNET Core|.NET Core]].
 
 ## Review the blip
 
@@ -33,4 +33,4 @@ This plan covers it. If you work with .NET today, the modern framework is covere
 ## Related blips
 
 - **[[C-sharp 4.0|C# 4.0]]**: the language that ASP.NET MVC applications were written in, on the Radar at the same time.
-- **[[.NET Core]]**: the cross-platform, open-source rewrite of .NET that ASP.NET MVC was merged into.
+- **[[dotNET Core|.NET Core]]**: the cross-platform, open-source rewrite of .NET that ASP.NET MVC was merged into.

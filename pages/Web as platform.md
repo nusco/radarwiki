@@ -31,7 +31,7 @@ Tell how much of the web an API really uses.
 
 This plan covers it. The blip's view of the web led straight to [[Microservices]], which have their own blip. What the web was proposed as an alternative to, the enterprise service bus, is in [[ESB]].
 
-**Left out from the blip:** AtomPub, which the January 2011 version lists. It's an almost forgotten publishing protocol. OAuth is still everywhere, but it's a security topic of its own, covered in [[OAuth]].
+**Left out from the blip:** AtomPub, which the January 2011 version lists. It's an almost forgotten publishing protocol, briefly covered in [[ATOM]]. OAuth is still everywhere, but it's a security topic of its own, covered in [[OAuth]].
 
 ## Review the blip
 

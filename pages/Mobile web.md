@@ -30,7 +30,7 @@ How a single website adapts to any device.
 
 ## Wrap-up
 
-This plan covers it. Responsive design later got its own blip, [[Responsive web design]], and installable web apps are in [[Progressive Web Applications]].
+This plan covers it. The technique that the 2011 version recommends is in [[Progressive Enhancement]]. Responsive design later got its own blip, [[Responsive web design]], and installable web apps are in [[Progressive Web Applications]].
 
 ## Review the blip
 

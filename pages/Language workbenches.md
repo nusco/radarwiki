@@ -28,7 +28,7 @@ Tools to build languages and their editors together.
 
 ## Wrap-up
 
-This plan covers it. Editors for many languages are discussed in [[Polyglot development environments]], and their modern form in [[Language Server Protocol]].
+This plan covers it. The workbench that never shipped is in [[Intentional Software]]. Editors for many languages are discussed in [[Polyglot development environments]], and their modern form in [[Language Server Protocol]].
 
 ## Review the blip
 
