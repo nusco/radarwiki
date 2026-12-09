@@ -33,17 +33,6 @@ Unlike AI-generated courses, the plans in RadarWiki point to material created by
 4. **Mostly skills.** The system is skill files, plus a script that downloads the Radar.
 5. **Never lose progress.** Edits are surgical: changing one item never resets your checked boxes.
 
-### Note
-
-Contact MV about the inconsistencies I'm finding between the Radar PDFs and the search system. I compared the first seven Radars (2010–2012) with the search system, without checking rings, and I also checked MCP in the April 2025 PDF. So there may be more. I found:
-
-- MCP: in the April 2025 PDF (Platforms, Assess, blip 40), but missing from its blip history.
-- RDF triple stores: in the April 2010 PDF (blip 23), but missing from its blip history.
-- RDFa: shown for April 2010, though the PDF doesn't list it as a blip.
-- RDF & SPARQL: in the January 2010 PDF, but shown as RDFa on the site.
-
-Are they interested in fixing these, or should we live with them?
-
 ### My Backlog
 
 **Manage homonymous blips**
