@@ -12,7 +12,7 @@ The blip's argument is short and still holds, so this is a quick plan.
 
 ## Current state (late 2026)
 
-Scrum certifications started in the early 2000s, with the Scrum Alliance's Certified ScrumMaster: attend a two-day course, and you're certified. They became an industry, with hundreds of thousands of holders, competing bodies such as Scrum.org, and a ladder of more advanced titles. The Radar kept them on Hold for years, because a course certificate says little about whether someone can help a team work in an agile way. That criticism is still widespread among agile practitioners, and it later extended to scaled frameworks like SAFe, which the Radar also put on Hold. Certifications remain popular anyway, because they help people get hired and help companies screen candidates.
+Scrum certifications started in the early 2000s, with the Scrum Alliance's Certified ScrumMaster: attend a two-day course, and you're certified. They became an industry, with hundreds of thousands of holders, competing bodies such as Scrum.org, and a ladder of more advanced titles. The Radar kept them on Hold (currently Caution) for years, because a course certificate says little about whether someone can help a team work in an agile way. That criticism is still widespread among agile practitioners, and it later extended to scaled frameworks like SAFe, which the Radar also put on Hold. Certifications remain popular anyway, because they help people get hired and help companies screen candidates.
 
 ## Level 1 — Does it correlate with competence? (~20 min)
 

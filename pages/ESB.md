@@ -12,7 +12,7 @@ Few teams buy an enterprise service bus today, so this is a quick plan. Its less
 
 ## Current state (late 2026)
 
-In the 2000s, Service-Oriented Architecture (SOA) was the big idea in enterprise IT, and vendors such as IBM, Oracle and TIBCO sold the enterprise service bus (ESB) as its heart: a central product that routed, transformed and orchestrated messages between all of a company's systems. The Radar kept ESBs on Hold for years, because putting business logic in the middleware made it a bottleneck that only specialists could change. The microservices movement turned that view into a slogan, "smart endpoints and dumb pipes", and ESBs faded, though many still run in banks and governments. The temptation never went away: in 2017, the Radar warned teams about rebuilding ESBs on top of Kafka, and API gateways and integration platforms can attract the same kind of central logic.
+In the 2000s, Service-Oriented Architecture (SOA) was the big idea in enterprise IT, and vendors such as IBM, Oracle and TIBCO sold the enterprise service bus (ESB) as its heart: a central product that routed, transformed and orchestrated messages between all of a company's systems. The Radar kept ESBs on Hold (currently Caution) for years, because putting business logic in the middleware made it a bottleneck that only specialists could change. The microservices movement turned that view into a slogan, "smart endpoints and dumb pipes", and ESBs faded, though many still run in banks and governments. The temptation never went away: in 2017, the Radar warned teams about rebuilding ESBs on top of Kafka, and API gateways and integration platforms can attract the same kind of central logic.
 
 ## Level 1 — Smart endpoints, dumb pipes (~30 min)
 

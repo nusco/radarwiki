@@ -25,3 +25,8 @@ At the moment, the Wiki contains every blip from the latest Radar (volume 35, No
 
 I'll add blips from older radars as I work on the skill files. You can skip past me if you want, and ask your agent to generate any course you need. Just give it a [blip from any Radar edition](https://www.thoughtworks.com/radar/search).
 
+## FAQ
+
+**Where did the Hold ring go?**
+The Radar renamed the outermost ring from "Hold" to "Caution" in April 2026 (volume 34). The wiki uses the current name.
+

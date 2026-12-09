@@ -12,7 +12,7 @@ This plan builds on [[Domain-Specific Languages]]: language workbenches are tool
 
 ## Current state (late 2026)
 
-A language workbench is an environment for designing your own languages, together with their editors, so that experts can write code in the terms of their domain. Martin Fowler named the idea in 2005. The tools the blip mentions had different fates: JetBrains MPS is still developed and used in some industrial niches, such as embedded systems and insurance; Intentional Software never released a public product and was bought by Microsoft in 2017. The Radar kept the category in Hold, and language workbenches never went mainstream. Their best idea, editors that understand any language, reached everyone in a simpler form, through the Language Server Protocol.
+A language workbench is an environment for designing your own languages, together with their editors, so that experts can write code in the terms of their domain. Martin Fowler named the idea in 2005. The tools the blip mentions had different fates: JetBrains MPS is still developed and used in some industrial niches, such as embedded systems and insurance; Intentional Software never released a public product and was bought by Microsoft in 2017. The Radar kept the category in Hold (currently Caution), and language workbenches never went mainstream. Their best idea, editors that understand any language, reached everyone in a simpler form, through the Language Server Protocol.
 
 ## Level 1 — What it is (~40 min)
 

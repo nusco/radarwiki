@@ -6,7 +6,7 @@ description: The structure of a learning plan, section by section. It only conta
 - **Time:** {Ex.: "~45 minutes"}
 - **Radar edition:** {Ex.: "November 2025 and April 2026"}
 - **Quadrant:** {"Techniques", "Tools", "Platforms", or "Languages & Frameworks"}
-- **Ring:** {"Adopt", "Trial", "Assess", or "Caution" (formerly "Hold")}
+- **Ring:** {"Adopt", "Trial", "Assess", or "Caution"}
 - **Updated:** {The update date of the page. Ex.: "2026-10-21"}
 - **Status:** {Always "#undone"}
 

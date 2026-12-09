@@ -12,7 +12,7 @@ Few new systems use the WS-* standards, so this is a quick historical plan.
 
 ## Current state (late 2026)
 
-"WS-*" was the family of web services standards built on SOAP and XML in the 2000s: WS-Security, WS-ReliableMessaging, WS-AtomicTransaction and dozens more, written by vendor committees. The basic layer, SOAP with WSDL descriptions, worked reasonably well across vendors, but the rest of the stack grew so large and complex that few developers could use it. The Radar kept WS-* on Hold for years and pointed to simpler web techniques, such as REST and OAuth. That view won: new APIs are HTTP and JSON, with gRPC and GraphQL for some uses. SOAP survives in older enterprise, banking and government integrations, so you can still meet it, but nobody extends the stack anymore.
+"WS-*" was the family of web services standards built on SOAP and XML in the 2000s: WS-Security, WS-ReliableMessaging, WS-AtomicTransaction and dozens more, written by vendor committees. The basic layer, SOAP with WSDL descriptions, worked reasonably well across vendors, but the rest of the stack grew so large and complex that few developers could use it. The Radar kept WS-* on Hold (currently Caution) for years and pointed to simpler web techniques, such as REST and OAuth. That view won: new APIs are HTTP and JSON, with gRPC and GraphQL for some uses. SOAP survives in older enterprise, banking and government integrations, so you can still meet it, but nobody extends the stack anymore.
 
 ## Level 1 — Why the stack lost (~20 min)
 

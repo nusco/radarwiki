@@ -2,7 +2,7 @@
 - **Time:** ~1.5 hours
 - **Radar edition:** November 2025
 - **Quadrant:** Techniques
-- **Ring:** Hold
+- **Ring:** Caution
 - **Updated:** 2026-11-24
 - **Status:** #undone
 
@@ -12,7 +12,7 @@ This plan assumes that you know how MCP tools work, from [[Model Context Protoco
 
 ## Current state (late 2026)
 
-This entry appeared once, as *Hold*, in November 2025. It isn't in the April 2026 or November 2026 Radars, but its ideas live on in [[MCP by default]], which takes them further: sometimes the best MCP server is no MCP server at all. Converters are still common. FastMCP still includes an OpenAPI provider, but its docs say LLMs work better with curated servers than with converted ones.
+This entry appeared once, as *Hold* (currently Caution), in November 2025. It isn't in the April 2026 or November 2026 Radars, but its ideas live on in [[MCP by default]], which takes them further: sometimes the best MCP server is no MCP server at all. Converters are still common. FastMCP still includes an OpenAPI provider, but its docs say LLMs work better with curated servers than with converted ones.
 
 ## Level 1 — The anti-pattern (~30 min)
 

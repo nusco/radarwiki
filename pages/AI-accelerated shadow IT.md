@@ -2,7 +2,7 @@
 - **Time:** ~30 minutes
 - **Radar edition:** April 2025, November 2025, April 2026 and November 2026
 - **Quadrant:** Techniques
-- **Ring:** Caution (formerly Hold)
+- **Ring:** Caution
 - **Updated:** 2026-11-25
 - **Status:** #undone
 

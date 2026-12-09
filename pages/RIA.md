@@ -12,7 +12,7 @@ The technologies in the blip are all gone, so this is a quick historical plan.
 
 ## Current state (late 2026)
 
-Rich Internet Applications (RIA) were desktop-like apps that ran in the browser through a plugin: Adobe Flash and Flex, Microsoft Silverlight, or JavaFX. Vendors pushed them hard around 2010, and the Radar moved them to Hold, because they were hard to test, locked you into a vendor, and broke basic web features like bookmarks. The end came quickly: Apple refused to put Flash on the iPhone, HTML5 and JavaScript caught up, and the plugins died. Flash reached its end of life in 2020 and Silverlight in 2021. Today, rich apps are written in JavaScript frameworks, and WebAssembly lets other languages run in the browser, without a plugin.
+Rich Internet Applications (RIA) were desktop-like apps that ran in the browser through a plugin: Adobe Flash and Flex, Microsoft Silverlight, or JavaFX. Vendors pushed them hard around 2010, and the Radar moved them to Hold (currently Caution), because they were hard to test, locked you into a vendor, and broke basic web features like bookmarks. The end came quickly: Apple refused to put Flash on the iPhone, HTML5 and JavaScript caught up, and the plugins died. Flash reached its end of life in 2020 and Silverlight in 2021. Today, rich apps are written in JavaScript frameworks, and WebAssembly lets other languages run in the browser, without a plugin.
 
 ## Level 1 — Why plugins lost (~25 min)
 

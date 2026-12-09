@@ -12,7 +12,7 @@ Google Wave was shut down in 2012, so this is a quick historical plan.
 
 ## Current state (late 2026)
 
-Google Wave, unveiled at Google I/O in May 2009, mixed email, chat and shared documents into "waves" that several people edited live, character by character. It was hyped and invite-only, and the Radar put it in Hold because it was an unstable beta. Google stopped developing it in August 2010, for lack of users, and shut it down in 2012. The Apache Software Foundation took over the code, but that project was retired too. Wave's technology outlived it: the live collaborative editing that it showed off is now standard in Google Docs and in tools like Notion, Figma and Slack.
+Google Wave, unveiled at Google I/O in May 2009, mixed email, chat and shared documents into "waves" that several people edited live, character by character. It was hyped and invite-only, and the Radar put it in Hold (currently Caution) because it was an unstable beta. Google stopped developing it in August 2010, for lack of users, and shut it down in 2012. The Apache Software Foundation took over the code, but that project was retired too. Wave's technology outlived it: the live collaborative editing that it showed off is now standard in Google Docs and in tools like Notion, Figma and Slack.
 
 ## Level 1 — The rise and fall of Wave (~20 min)
 
