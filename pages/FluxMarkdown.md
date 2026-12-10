@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Tools
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-12-09
 - **Status:** #undone
 
 A small utility gets a short plan.
@@ -24,7 +24,7 @@ Preview rendered Markdown, with diagrams and math, by pressing Space in Finder.
 
 Install it, and preview an agent-written plan.
 
-- [ ] **~10 min** · **Do:** Install it from the [README](https://github.com/xykong/flux-markdown) (`brew install --cask xykong/tap/flux-markdown`), turn off usage statistics in its settings if you prefer, and preview a Markdown file with a Mermaid diagram, such as a plan an agent wrote. If the preview doesn't change, see the README's troubleshooting section.
+- [ ] **~10 min** · **Do:** Install it from the [README](https://github.com/xykong/flux-markdown) (`brew install --cask xykong/tap/flux-markdown`), turn off usage statistics in its settings if you prefer, and preview a Markdown file with a Mermaid diagram, such as the one your agent wrote in the [[Mermaid]] plan. If the preview doesn't change, see the README's troubleshooting section.
 
 ## Wrap-up
 
