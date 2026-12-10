@@ -38,6 +38,8 @@ Unlike AI-generated courses, the plans in RadarWiki point to material created by
 **Automate tagging**
 _Note: to be refined._
 Maintaining #undone/#wip/#done by hand is error-prone and annoying. Is there an easy way to do it automatically? (Probably deserves a deterministic program, but where do we hook it? Git hook or elsewhere?)
+- Switch the tagging naming convention from #undone/#wip/#done to #todo/#doing/#done, that is more standard.
+- Also change the coloring rules in the graph to match the new tags.
 
 **Make Naive API-to-MCP Conversion Independent from the Wiki**
 _Note: to be refined._
