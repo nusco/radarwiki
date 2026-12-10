@@ -40,7 +40,7 @@ See why faster coding moves the bottleneck, and use your map to find where it mo
 
 ## Wrap-up
 
-This plan covers the technique. The practice it comes from, Continuous Delivery, deserves its own study: the 2010 book by Jez Humble and David Farley, which the blip links to, is still the reference.
+This plan covers the technique. The practice it comes from is covered in [[Continuous Delivery (CD)]]. The 2010 book by Jez Humble and David Farley, which the blip links to, is still the reference.
 
 ## Review the blip
 
