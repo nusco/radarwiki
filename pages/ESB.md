@@ -27,7 +27,7 @@ Why the Radar wanted the intelligence out of the bus.
 
 ## Wrap-up
 
-This plan covers it. What the Radar suggested instead is in [[Message buses without smarts]], and the web as an integration platform is in [[Web as platform]].
+This plan covers it. What the Radar suggested instead is in [[Message buses without smarts]], and the web as an integration platform is in [[Web as platform]]. The architecture described in the article on microservices is covered in full in [[Microservices]].
 
 ## Review the blip
 
