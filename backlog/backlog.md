@@ -41,10 +41,6 @@ Maintaining #undone/#wip/#done by hand is error-prone and annoying. Is there an 
 - Switch the tagging naming convention from #undone/#wip/#done to #todo/#doing/#done, that is more standard.
 - Also change the coloring rules in the graph to match the new tags.
 
-**Make Naive API-to-MCP Conversion Independent from the Wiki**
-_Note: to be refined._
-The **Do** activity in `Naive API-to-MCP conversion.md` is built on the wiki's own `Thoughtworks Radar` folder, which breaks the "Pages don't depend on the wiki itself" rule. The activity needs a setup that doesn't rely on the wiki. The page is complete, so ask the learner before changing it.
-
 **Re-evaluate timing estimates**
 My "3x" rule is probably overdone for things such as conf videos. See the "ATOM" blip for an example: it's short, but the presence of a 1-hour conf talk makes it 3.5 hours, that is definitely overestimated. Maybe "2x" would work better, or maybe I should have more specific rules for reading/watching/etc.? 
 
