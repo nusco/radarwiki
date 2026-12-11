@@ -31,7 +31,7 @@ Understand why each principle matters, in the authors' words.
 
 ## Wrap-up
 
-This plan covers the principles. Lean thinking applied to design decisions is in [[Emergent design]], and flow metrics for delivery are in [[DORA metrics]]. If you want to go deeper into flow, Kanban is the natural next topic.
+This plan covers the principles. Lean thinking applied to design decisions is in [[Emergent design]], and flow metrics for delivery are in [[DORA metrics]]. If you want to go deeper into flow, limiting work in progress is covered in [[Work-in-Progress limits]].
 
 **Left out from the blip:** set-based design, which the April 2010 version mentions. It's a lean product development technique that rarely shows up in software today.
 
