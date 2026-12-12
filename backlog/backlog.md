@@ -35,6 +35,14 @@ Unlike AI-generated courses, the plans in RadarWiki point to material created by
 
 ### My Backlog
 
+**Show learning time in index pages**
+As a learner, I want to see each page's estimated learning time next to its blip in index pages such as "Blips by year", so that I can pick a topic that fits the time I have.
+- [ ] Each blip in "Blips by year" (and in the future, other index pages) shows its page's **Time** after its name, like "Act (45m)" or "MCP by default (2h 15m)".
+- [ ] Times are in minutes up to 59 ("45m"), and in hours and minutes from one hour on ("1h", "1h 30m", "2h 15m").
+- [ ] Times are implicitly estimates. The "~" of the **Time** field isn't shown.
+- [ ] The **Time** field comes in two forms: "~1 hour 15 minutes" and "~1.25 hours" (also "~1.5 hours", "~2.5 hours", "~1.75 hours"). The script has to read both. The pages should be made consistent and all use the "1h 30m" format.
+  - A page with a **Time** the script can't read should be reported, like a page whose blip isn't in the cache.
+
 **Decide the source of truth for Radar data**
 As the Maintainer, I want one documented source of truth for Radar data (which blips are in which edition, with which quadrant and ring), so that the Wikimaster and the scripts stop getting different answers from different copies.
 - [ ] TO DECIDE: the external source of truth.
