@@ -7,9 +7,10 @@ description: How the RadarWiki works as a whole, whatever the page: the folder l
 
 ## Layout
 
-- `skills/` holds all the know-how about the wiki: this skill, and one skill for each type of page, with that page's template inside its folder. The only page type so far is the learning plan, in the `learning-plan` skill. Agents find the skills through `.claude/skills`, a link to this folder.
+- `skills/` holds all the know-how about the wiki: this skill, with its scripts in `scripts/`, and one skill for each type of page, with that page's template inside its folder. The only page type so far is the learning plan, in the `learning-plan` skill. Agents find the skills through `.claude/skills`, a link to this folder.
 - `pages/` holds the wiki pages, one Markdown file per page.
-- `Thoughtworks Radar/` holds one file per Radar edition, listing its blips, and the script that downloads them.
+- `Thoughtworks Radar/` holds one file per Radar edition, listing its blips, and the script that downloads them. The script's `.radar-cache.json` holds every blip's history timeline. It's data, not just a cache: keep it committed.
+- `Blips by year.md` is an index of the pages by the years when their blips appeared in the Radar. See [Index pages](#index-pages).
 
 ## Naming and links
 
@@ -43,7 +44,13 @@ description: How the RadarWiki works as a whole, whatever the page: the folder l
   - If a related topic has no page yet, an existing page can cover it briefly. When that topic gets its own page, apply the rule above.
 - **Pages don't depend on the wiki itself.** The wiki's folders, files, skills and scripts can change, and a clone of the wiki can change them in its own way, so a page that relies on them can break without anyone noticing. Never build an activity or a statement on them, as in "this repository has no `CLAUDE.md`" or "count the ticked items in `Thoughtworks Radar/`". Set exercises in the learner's own projects, or in a setup that the exercise describes in full.
 - **Call the Hold ring "Caution".** The Radar renamed Hold to Caution in April 2026 (volume 34), and older editions still say Hold. Pages use the current name, so that the learner can search them by ring: a page's **Ring** field says "Caution", with nothing else. Text that tells history can keep the name of its time, like "the Radar put it on Hold". Where that could confuse the learner, add "(currently Caution)", usually once per page at most.
-- **Structural links go to pages, not sources.** A structural link is one that helps the learner find their way between topics, such as a list of related topics, a series list, or an entry in an index file (for example, a hypothetical `Index.md` listing all topics). Make that link a wiki link to the topic's page, even if the page doesn't exist yet, and don't add a second link to the topic's blip next to it. Link to the blip itself only when the learner needs to read it, such as in the page's metadata or in an activity that asks the learner to read the blip.
+- **Structural links go to pages, not sources.** A structural link is one that helps the learner find their way between topics, such as a list of related topics, a series list, or an entry in an index file (for example, a hypothetical `Index.md` listing all topics). Make that link a wiki link (except in the generated index pages, see [Index pages](#index-pages)) to the topic's page, even if the page doesn't exist yet, and don't add a second link to the topic's blip next to it. Link to the blip itself only when the learner needs to read it, such as in the page's metadata or in an activity that asks the learner to read the blip.
+
+## Index pages
+
+`Blips by year.md`, in the root, lists every page under each year when its blip appeared in the Radar. The script `skills/radarwiki/scripts/blips_by_year.py` generates it: never edit it by hand. Whenever you add pages or change them, including for a new Radar edition, run `python3 skills/radarwiki/scripts/blips_by_year.py` from the root. The script takes the years from the blip timelines in `.radar-cache.json`, so a page whose blip isn't there is left out, and the script reports it: tell the learner.
+
+The index has to work without Obsidian, so readers can browse it on GitHub too. Each year is a `<details>` block, which collapses on GitHub and in Obsidian. Inside it, the links are HTML, like `<a class="internal-link" data-href="pages/Act.md" href="pages/Act.md">Act</a>`, because Obsidian doesn't render Markdown links or wiki links inside `<details>`. The `internal-link` class and `data-href` make Obsidian treat it as a link to a page, with hover preview. GitHub drops them and follows the `href`. As a bonus, Obsidian doesn't count these links, so the index stays out of the graph and the backlinks.
 
 ## Research integrity
 
