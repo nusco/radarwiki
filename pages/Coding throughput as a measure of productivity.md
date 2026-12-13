@@ -1,9 +1,9 @@
 - **Blip:** [Coding throughput as a measure of productivity](https://www.thoughtworks.com/radar/techniques/coding-throughput-as-a-measure-of-productivity)
-- **Time:** ~45 minutes
+- **Time:** ~30 minutes
 - **Radar edition:** April 2026 and November 2026
 - **Quadrant:** Techniques
 - **Ring:** Caution
-- **Updated:** 2026-11-25
+- **Updated:** 2026-12-12
 - **Status:** #undone
 
 ---
@@ -18,11 +18,12 @@ Activity metrics, like lines of code, pull requests, the AI share of code or tok
 
 - [ ] **~10 min** · Read: [The Radar blip](https://www.thoughtworks.com/radar/techniques/coding-throughput-as-a-measure-of-productivity) (~2 min per version) — read both versions. April 2026 suggests a better leading indicator, first-pass acceptance rate, and November 2026 adds the warning about Goodhart's law.
 
-## Level 2 — Better measures (~35 min)
+## Level 2 — Better measures (~20 min)
 
-Learn the measures the blip recommends, and check the ones your organization uses.
+Tell activity metrics from outcome metrics, and check the ones your organization uses.
 
-- [ ] **~15 min** · Read: [DORA's software delivery performance metrics](https://dora.dev/guides/dora-metrics/) (Nathen Harvey, DORA, updated Jan 2026, ~5 min) — the five metrics, split into throughput and instability. Read "Common pitfalls" carefully: the first one is setting metrics as goals, which is the blip's point.
+The outcome measures the blip recommends, the five DORA metrics, are covered in [[DORA metrics]].
+
 - [ ] **~20 min** · **Do:** List the metrics your organization uses, or talks about, to judge AI adoption. Mark each one as activity or outcome. For each activity metric, write how a team could game it without delivering anything better. Then pick one outcome metric you'd propose instead.
 
 ## If you have extra time

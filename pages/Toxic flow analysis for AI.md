@@ -3,7 +3,7 @@
 - **Radar edition:** November 2025, April 2026 and November 2026
 - **Quadrant:** Techniques
 - **Ring:** Trial
-- **Updated:** 2026-11-24
+- **Updated:** 2026-12-12
 - **Status:** #undone
 
 This plan assumes that you know how prompt injection attacks MCP servers, from Level 4 of [[Model Context Protocol (MCP)]].
@@ -29,13 +29,9 @@ Find the toxic flows in your own agent setup, and know a simple rule for removin
 - [ ] **~40 min** · Read: [Agents Rule of Two](https://ai.meta.com/blog/practical-ai-agent-security/) (Meta, Oct 2025, 14 min) — a practical rule that follows from the lethal trifecta: in a session, an agent should have no more than two of untrusted input, sensitive data, and the ability to change things or communicate outside.
 - [ ] **~35 min** · **Do:** Draw the flow graph of your Claude Code setup by hand. List each MCP server, skill and built-in tool (web fetch, shell, file access), and mark which part of the trifecta it provides. For example, [[Context7]] brings in untrusted content, file reads can reach private data, and web fetch can send data out. Find one path that connects all three, and decide which leg you'd cut. Automated scanning is covered in [[Agent Scan]].
 
-## If you have extra time
-
-- [ ] **~5 min** · Read: [OpenClaw](https://www.thoughtworks.com/radar/tools/openclaw) (Radar, Apr 2026, ~2 min) — the "permission-hungry" agent the April 2026 version uses as its example.
-
 ## Wrap-up
 
-This plan is enough for a generalist. Limiting what a hijacked agent can do is covered in [[Agent sandboxing]], and the wider practice that toxic flow analysis belongs to in [[Threat modeling]].
+This plan is enough for a generalist. Limiting what a hijacked agent can do is covered in [[Agent sandboxing]], and the wider practice that toxic flow analysis belongs to in [[Threat modeling]]. The "permission-hungry" assistant that the April 2026 version uses as its example is covered in [[OpenClaw]].
 
 ## Review the blip
 

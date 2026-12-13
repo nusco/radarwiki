@@ -3,7 +3,7 @@
 - **Radar edition:** November 2025
 - **Quadrant:** Tools
 - **Ring:** Assess
-- **Updated:** 2026-11-30
+- **Updated:** 2026-12-12
 - **Status:** #undone
 
 ---
@@ -19,19 +19,11 @@ Explain why coding agents benefit from working with symbols (functions, classes,
 - [ ] **~5 min** · Read: [The Radar blip](https://www.thoughtworks.com/radar/tools/serena) (~1 min).
 - [ ] **~15 min** · Skim: [Serena's tools](https://oraios.github.io/serena/01-about/035_tools.html) (Serena docs, ~10 min) — the list the blip links to, which has since moved from the README to the docs. Look at `find_symbol`, `find_referencing_symbols` and `insert_after_symbol`, and compare them with the "read file" and "replace text" tools your agent uses by default.
 
-## Level 2 — How it works (~20 min)
+## Level 2 — Try it (~30 min)
 
-Know that Serena's tools run on language servers, the same Language Server Protocol (LSP) that gives your editor "go to definition", and try LSP-based code intelligence yourself.
+Use Serena's symbol-level tools on a real codebase.
 
-- [ ] **~20 min** · Skim: [Code intelligence plugins](https://code.claude.com/docs/en/plugins/code-intelligence) (Claude Code docs, ~7 min) — Claude Code's built-in way to give the agent a language server. Serena does the same through MCP. Skim the page, then install the Python plugin and ask Claude Code to find every caller of a function in a Python project you know.
-
-## Level 3 — From a tool to a technique (~10 min)
-
-Know where the idea went next.
-
-- [ ] **~10 min** · Read: [Code intelligence as agentic tooling](https://www.thoughtworks.com/radar/techniques/code-intelligence-as-agentic-tooling) (Radar, Apr 2026, ~2 min) — a general technique, with Serena as one of several tools, next to the LSP support you just tried.
-
-## If you have extra time
+How agents use language servers in general, including Claude Code's built-in plugins, is covered in [[Code intelligence as agentic tooling]].
 
 - [ ] **~30 min** · **Do:** If you work on a large codebase, install Serena (`uv tool install -p 3.13 serena-agent`, then `serena init`) and try a cross-file rename with it. Its advantage is small on small projects.
 

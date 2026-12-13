@@ -1,10 +1,12 @@
 - **Blip:** [OpenSpec](https://www.thoughtworks.com/radar/tools/openspec)
-- **Time:** ~1 hour 30 minutes
+- **Time:** ~50 minutes
 - **Radar edition:** April 2026 and November 2026
 - **Quadrant:** Tools
 - **Ring:** Trial
-- **Updated:** 2026-11-26
+- **Updated:** 2026-12-12
 - **Status:** #undone
+
+This plan assumes that you know what [[Spec-driven development]] is.
 
 ---
 
@@ -12,12 +14,13 @@
 
 Spec-driven development (SDD) became a trend in 2025: instead of prompting an agent directly, you agree on a written spec first, then let the agent implement it. Tools appeared fast, such as GitHub Spec Kit, Amazon's Kiro and BMAD, and critics noticed that they produce a lot of Markdown to review. OpenSpec is a lightweight, tool-agnostic alternative. Each change is a small set of "deltas" against a persistent spec, which makes it a better fit for existing codebases. It moved from *Assess* to *Trial* in November 2026, after several Thoughtworks teams used it successfully. It's evolving fast, and its docs don't always agree on command names.
 
-## Level 1 — What spec-driven development is (~45 min)
+## Level 1 — What OpenSpec is (~5 min)
 
-Agree with the agent on what to build, in a spec, before it writes code. And know the trade-offs of doing so.
+Know what sets OpenSpec apart from other spec-driven tools.
 
 - [ ] **~5 min** · Read: [The Radar blip](https://www.thoughtworks.com/radar/tools/openspec) (~2 min) — read both versions. Note what sets OpenSpec apart (deltas against a spec that stays current) and the usual warning about documentation sprawl.
-- [ ] **~40 min** · Read: [Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) (Birgitta Böckeler, martinfowler.com, Oct 2025, ~14 min) — linked from the blip. It sorts SDD into three levels (spec-first, spec-anchored, spec-as-source), and is frank about the costs. OpenSpec isn't in the article, but its distinctions tell you where OpenSpec sits: spec-anchored.
+
+The three levels of spec-driven development (spec-first, spec-anchored, spec-as-source) are covered in [[Spec-driven development]]. OpenSpec is spec-anchored.
 
 ## Level 2 — Use OpenSpec (~45 min)
 
@@ -28,7 +31,7 @@ Make one change to an existing codebase with OpenSpec's propose, apply and archi
 
 ## Wrap-up
 
-This plan covers OpenSpec, and gives a first look at spec-driven development. The technique has its own plan, [[Spec-driven development]], and the heavier alternative its own in [[GitHub Spec Kit]].
+This plan covers OpenSpec. The heavier alternative has its own plan, [[GitHub Spec Kit]].
 
 ## Review the blip
 

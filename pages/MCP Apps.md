@@ -34,7 +34,7 @@ Know the flow (the tool declares a UI, the host fetches and sandboxes it, the ap
 
 ## Wrap-up
 
-This plan covers it for a generalist. If you build agent products with a UI, also look at AG-UI, the competing approach that the blip compares it with.
+This plan covers it for a generalist. If you build agent products with a UI, also look at [[AG-UI Protocol|AG-UI]], the competing approach that the blip compares it with.
 
 ## Review the blip
 

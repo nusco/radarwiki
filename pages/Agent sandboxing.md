@@ -3,7 +3,7 @@
 - **Radar edition:** November 2026
 - **Quadrant:** Techniques
 - **Ring:** Adopt
-- **Updated:** 2026-11-26
+- **Updated:** 2026-12-12
 - **Status:** #undone
 
 ---
@@ -35,13 +35,9 @@ Go beyond the built-in sandbox, and choose an isolation level from the risk, as 
 - [ ] **~35 min** · Read: [External sandboxes for coding agents](https://blog.primeradiant.com/external-sandboxes-for-coding-agents/) (Simon Willison, Prime Radiant, Nov 2026, 12 min) — a recent take on moving the sandbox outside the agent, with three prototypes (a VM, a container, a microVM) and a proxy that controls network access and swaps in credentials. Read it for the design, not the setup commands: the prototypes are unaudited.
 - [ ] **~25 min** · **Do:** Pick three agent uses: one you run today, one unattended (like an overnight build), and one that reads untrusted content (like triaging public GitHub issues). For each, do a quick [[Threat modeling]] pass: what's the worst a hijacked agent could do? Then choose a boundary (built-in sandbox, container, microVM or remote sandbox) and a network policy, and write one line on why.
 
-## If you have extra time
-
-- [ ] **~20 min** · Read: [Development containers](https://code.claude.com/docs/en/devcontainer) (Claude Code docs, ~8 min for the first sections and "Restrict network egress") — the container option from the April 2026 blip, if you want to try one after the Level 3 exercise. Read the warning on what a container doesn't stop.
-
 ## Wrap-up
 
-This plan covers the technique for a generalist. Most of the remaining depth is in specific tools, such as [[nono.sh]] (an OS-level sandbox with shareable profiles) and container or microVM runtimes, and in agent security as a whole.
+This plan covers the technique for a generalist. Running an agent in a container, the option from the April 2026 blip, is covered in [[Dev Containers]]. Most of the remaining depth is in specific tools, such as [[nono.sh]] (an OS-level sandbox with shareable profiles) and container or microVM runtimes, and in agent security as a whole.
 
 ## Review the blip
 
