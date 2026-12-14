@@ -65,6 +65,9 @@ As the Maintainer, I want one documented source of truth for Radar data (which b
   - The root problem may be that the edition files mix source data with the learner's progress (ticks). Moving the ticks elsewhere would let the edition files be regenerated from the source whenever it changes. Or the edition files could become the learner's checklists only, and stop counting as data.
   - Affects the "Blips by year" script (which reads the cache), "Move the download script into the radarwiki skill", and the "Keeping up with the Radar" steps of the radarwiki skill.
 
+**Formalize Learning Paths**
+Do they work? If so, they deserve their own skill and more detailed instructions.
+
 **Move the download script into the radarwiki skill**
 _Technical note, not a real US._
 The download script lives in `Thoughtworks Radar/download-script/radar_to_todo.py`. Move it to `skills/radarwiki/scripts/`, next to the skill that runs it, so that all scripts follow the Agent Skills convention and the skill folder is self-contained.

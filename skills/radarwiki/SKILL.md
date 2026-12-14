@@ -9,6 +9,7 @@ description: How the RadarWiki works as a whole, whatever the page: the folder l
 
 - `skills/` holds all the know-how about the wiki: this skill, with its scripts in `scripts/`, and one skill for each type of page, with that page's template inside its folder. The only page type so far is the learning plan, in the `learning-plan` skill. Agents find the skills through `.claude/skills`, a link to this folder.
 - `pages/` holds the wiki pages, one Markdown file per page.
+- `paths/` holds learning paths: ordered lists of pages to study on a wider subject, such as `Agentic software development.md`.
 - `Thoughtworks Radar/` holds one file per Radar edition, listing its blips, and the script that downloads them. The script's `.radar-cache.json` holds every blip's history timeline. It's data, not just a cache: keep it committed.
 - `Blips by year.md` is an index of the pages by the years when their blips appeared in the Radar. See [Index pages](#index-pages).
 
