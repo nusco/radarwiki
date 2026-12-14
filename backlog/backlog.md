@@ -35,6 +35,9 @@ Unlike AI-generated courses, the plans in RadarWiki point to material created by
 
 ### My Backlog
 
+**Disambiguate names such as `AGENTS.md`**
+There is a file with that name in the project root. When the Wikimaster generates a link to the `AGENTS.md` blip from a path in `path`, clicking the link in Obsidian opens the project's AGENTS.md instead.
+
 **Show learning time in index pages**
 As a learner, I want to see each page's estimated learning time next to its blip in index pages such as "Blips by year", so that I can pick a topic that fits the time I have.
 - [ ] Each blip in "Blips by year" (and in the future, other index pages) shows its page's **Time** after its name, like "Act (45m)" or "MCP by default (2h 15m)".
