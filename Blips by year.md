@@ -546,12 +546,14 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 </details>
 
 <details>
-<summary>2023 (7)</summary>
+<summary>2023 (9)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/Arm in the cloud.md" href="pages/Arm%20in%20the%20cloud.md">Arm in the cloud</a></li>
 <li><a class="internal-link" data-href="pages/Dart.md" href="pages/Dart.md">Dart</a></li>
+<li><a class="internal-link" data-href="pages/LLM-powered autonomous agents.md" href="pages/LLM-powered%20autonomous%20agents.md">LLM-powered autonomous agents</a></li>
 <li><a class="internal-link" data-href="pages/Mermaid.md" href="pages/Mermaid.md">Mermaid</a></li>
 <li><a class="internal-link" data-href="pages/Passkeys.md" href="pages/Passkeys.md">Passkeys</a></li>
+<li><a class="internal-link" data-href="pages/Prompt engineering.md" href="pages/Prompt%20engineering.md">Prompt engineering</a></li>
 <li><a class="internal-link" data-href="pages/Promptfoo.md" href="pages/Promptfoo.md">Promptfoo</a></li>
 <li><a class="internal-link" data-href="pages/SolidJS.md" href="pages/SolidJS.md">SolidJS</a></li>
 <li><a class="internal-link" data-href="pages/Zero trust security for CI-CD.md" href="pages/Zero%20trust%20security%20for%20CI-CD.md">Zero trust security for CI/CD</a></li>
@@ -559,7 +561,7 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 </details>
 
 <details>
-<summary>2024 (20)</summary>
+<summary>2024 (23)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/Arm in the cloud.md" href="pages/Arm%20in%20the%20cloud.md">Arm in the cloud</a></li>
 <li><a class="internal-link" data-href="pages/ClickHouse.md" href="pages/ClickHouse.md">ClickHouse</a></li>
@@ -572,10 +574,13 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/Langfuse.md" href="pages/Langfuse.md">Langfuse</a></li>
 <li><a class="internal-link" data-href="pages/LiteLLM.md" href="pages/LiteLLM.md">LiteLLM</a></li>
 <li><a class="internal-link" data-href="pages/LLM as a judge.md" href="pages/LLM%20as%20a%20judge.md">LLM as a judge</a></li>
+<li><a class="internal-link" data-href="pages/LLM-powered autonomous agents.md" href="pages/LLM-powered%20autonomous%20agents.md">LLM-powered autonomous agents</a></li>
 <li><a class="internal-link" data-href="pages/mise.md" href="pages/mise.md">mise</a></li>
 <li><a class="internal-link" data-href="pages/NeMo Guardrails.md" href="pages/NeMo%20Guardrails.md">NeMo Guardrails</a></li>
 <li><a class="internal-link" data-href="pages/Passkeys.md" href="pages/Passkeys.md">Passkeys</a></li>
+<li><a class="internal-link" data-href="pages/Replacing pair programming with AI.md" href="pages/Replacing%20pair%20programming%20with%20AI.md">Replacing pair programming with AI</a></li>
 <li><a class="internal-link" data-href="pages/Small language models.md" href="pages/Small%20language%20models.md">Small language models</a></li>
+<li><a class="internal-link" data-href="pages/Software engineering agents.md" href="pages/Software%20engineering%20agents.md">Software engineering agents</a></li>
 <li><a class="internal-link" data-href="pages/Structured output from LLMs.md" href="pages/Structured%20output%20from%20LLMs.md">Structured output from LLMs</a></li>
 <li><a class="internal-link" data-href="pages/Text to SQL.md" href="pages/Text%20to%20SQL.md">Text to SQL</a></li>
 <li><a class="internal-link" data-href="pages/Using GenAI to understand legacy codebases.md" href="pages/Using%20GenAI%20to%20understand%20legacy%20codebases.md">Using GenAI to understand legacy codebases</a></li>
@@ -585,7 +590,7 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 </details>
 
 <details>
-<summary>2025 (118)</summary>
+<summary>2025 (122)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/dotNET Aspire.md" href="pages/dotNET%20Aspire.md">.NET Aspire</a></li>
 <li><a class="internal-link" data-href="pages/AG-UI Protocol.md" href="pages/AG-UI%20Protocol.md">AG-UI Protocol</a></li>
@@ -596,6 +601,7 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/AI Design Reviewer.md" href="pages/AI%20Design%20Reviewer.md">AI Design Reviewer</a></li>
 <li><a class="internal-link" data-href="pages/AI for code migrations.md" href="pages/AI%20for%20code%20migrations.md">AI for code migrations</a></li>
 <li><a class="internal-link" data-href="pages/AI-accelerated shadow IT.md" href="pages/AI-accelerated%20shadow%20IT.md">AI-accelerated shadow IT</a></li>
+<li><a class="internal-link" data-href="pages/AI-friendly code design.md" href="pages/AI-friendly%20code%20design.md">AI-friendly code design</a></li>
 <li><a class="internal-link" data-href="pages/AI-powered UI testing.md" href="pages/AI-powered%20UI%20testing.md">AI-powered UI testing</a></li>
 <li><a class="internal-link" data-href="pages/Amazon S3 Vectors.md" href="pages/Amazon%20S3%20Vectors.md">Amazon S3 Vectors</a></li>
 <li><a class="internal-link" data-href="pages/Anchoring coding agents to a reference application.md" href="pages/Anchoring%20coding%20agents%20to%20a%20reference%20application.md">Anchoring coding agents to a reference application</a></li>
@@ -675,9 +681,11 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/Power user for dbt.md" href="pages/Power%20user%20for%20dbt.md">Power user for dbt</a></li>
 <li><a class="internal-link" data-href="pages/Pre-commit hooks.md" href="pages/Pre-commit%20hooks.md">Pre-commit hooks</a></li>
 <li><a class="internal-link" data-href="pages/Presidio.md" href="pages/Presidio.md">Presidio</a></li>
+<li><a class="internal-link" data-href="pages/Prompt engineering.md" href="pages/Prompt%20engineering.md">Prompt engineering</a></li>
 <li><a class="internal-link" data-href="pages/Pydantic.md" href="pages/Pydantic.md">Pydantic</a></li>
 <li><a class="internal-link" data-href="pages/Pydantic AI.md" href="pages/Pydantic%20AI.md">Pydantic AI</a></li>
 <li><a class="internal-link" data-href="pages/RelationalAI.md" href="pages/RelationalAI.md">RelationalAI</a></li>
+<li><a class="internal-link" data-href="pages/Replacing pair programming with AI.md" href="pages/Replacing%20pair%20programming%20with%20AI.md">Replacing pair programming with AI</a></li>
 <li><a class="internal-link" data-href="pages/Restate.md" href="pages/Restate.md">Restate</a></li>
 <li><a class="internal-link" data-href="pages/SAIF.md" href="pages/SAIF.md">SAIF</a></li>
 <li><a class="internal-link" data-href="pages/Self-serve UI prototyping with GenAI.md" href="pages/Self-serve%20UI%20prototyping%20with%20GenAI.md">Self-serve UI prototyping with GenAI</a></li>
@@ -685,6 +693,7 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/Service mesh without sidecar.md" href="pages/Service%20mesh%20without%20sidecar.md">Service mesh without sidecar</a></li>
 <li><a class="internal-link" data-href="pages/SkyPilot.md" href="pages/SkyPilot.md">SkyPilot</a></li>
 <li><a class="internal-link" data-href="pages/Small language models.md" href="pages/Small%20language%20models.md">Small language models</a></li>
+<li><a class="internal-link" data-href="pages/Software engineering agents.md" href="pages/Software%20engineering%20agents.md">Software engineering agents</a></li>
 <li><a class="internal-link" data-href="pages/Spec-driven development.md" href="pages/Spec-driven%20development.md">Spec-driven development</a></li>
 <li><a class="internal-link" data-href="pages/Standalone data engineering teams.md" href="pages/Standalone%20data%20engineering%20teams.md">Standalone data engineering teams</a></li>
 <li><a class="internal-link" data-href="pages/StarRocks.md" href="pages/StarRocks.md">StarRocks</a></li>

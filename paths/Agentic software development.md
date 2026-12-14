@@ -1,24 +1,24 @@
-- **Time:** ~95 hours (~89 hours of existing pages, plus ~6 hours for the six topics with no page yet), and ~11 more for the optional side trips
-- **Topics:** 74 core, 12 optional
+- **Time:** ~96.5 hours, and ~11 more for the optional side trips
+- **Topics:** 73 core, 12 optional
 
 A path through the Radar's blips on building software with coding agents, from the first agents to teams of agents working overnight. Each stage builds on the ones before it, and within a stage, each page comes after the pages it assumes. The path leaves out frameworks for building your own agents and infrastructure for serving models, which deserve paths of their own.
 
-Topics marked *(no page yet)* have no page in the wiki yet: their time is a rough estimate of an hour each. *(Optional)* topics are side trips. Where the path says "or", pick one: the time counts the first.
+*(Optional)* topics are side trips. Where the path says "or", pick one: the time counts the first.
 
-## 1. Foundations (~15 hours)
+## 1. Foundations (~17 hours)
 
 What coding agents are, and how to give them the right context.
 
-1. [[LLM-powered autonomous agents]] *(no page yet)*
-2. [[Software engineering agents]] *(no page yet)*
+1. [[LLM-powered autonomous agents]] (~1 hour 10 minutes)
+2. [[Software engineering agents]] (~1 hour 35 minutes)
 3. [[Claude Code]] (~2 hours 40 minutes)
-4. [[Prompt engineering]] *(no page yet)*
+4. [[Prompt engineering]] (~2 hours 15 minutes)
 5. [[Context engineering]] (~2 hours 45 minutes)
 6. [[AGENTS.md]] (~2 hours)
 7. [[Curated shared instructions for software teams]] (~1 hour 15 minutes)
 8. [[Agent instruction bloat]] (~55 minutes)
 9. [[Complacency with AI-generated code]] (~1 hour 20 minutes)
-10. [[Replacing pair programming with AI]] *(no page yet)*
+10. [[Replacing pair programming with AI]] (~1 hour)
 
 ## 2. Extending the agent (~20.5 hours)
 
@@ -48,12 +48,12 @@ Deciding what the agent builds before it builds it.
 27. [[Beads]] (~1.5 hours)
 28. [[Linear]] (~40 minutes, optional)
 
-## 4. Steering and verifying the output (~11.5 hours)
+## 4. Steering and verifying the output (~12 hours)
 
 Showing the agent what good code looks like, checking what it writes, and improving the harness from what goes wrong.
 
 29. [[Anchoring coding agents to a reference application]] (~45 minutes)
-30. [[AI-friendly code design]] *(no page yet)*
+30. [[AI-friendly code design]] (~1 hour 25 minutes)
 31. [[Feedback sensors for coding agents]] (~1 hour 35 minutes)
 32. [[Habit Hooks]] (~45 minutes, optional)
 33. [[Mutation testing]] (~3 hours)
@@ -121,7 +121,7 @@ Running agents in parallel, in loops and unattended, all the way to production.
 70. [[Agent pipeline responsibility]] (~40 minutes)
 71. [[Production-aware coding agents]] (~1 hour 25 minutes)
 
-## 10. Teams, the organization and model choice (~11.5 hours)
+## 10. Teams, the organization and model choice (~10.5 hours)
 
 Measuring the impact of agents, scaling them across a company, and choosing which models to run.
 
@@ -135,13 +135,12 @@ Measuring the impact of agents, scaling them across a company, and choosing whic
 79. [[Small language models]] (~1 hour 15 minutes)
 80. [[Open-weight models]] (~1 hour 15 minutes)
 81. [[Local coding models]] (~1 hour 20 minutes)
-82. [[Local coding assistants]] *(no page yet)*
 
 ## Other coding agents (~6 hours, optional)
 
 Each of these pages compares its agent with Claude Code.
 
-83. [[Cursor]] (~1 hour 25 minutes)
-84. [[OpenAI Codex]] (~1 hour 20 minutes)
-85. [[OpenCode]] (~1 hour 10 minutes)
-86. [[Pi]] (~2 hours)
+82. [[Cursor]] (~1 hour 25 minutes)
+83. [[OpenAI Codex]] (~1 hour 20 minutes)
+84. [[OpenCode]] (~1 hour 10 minutes)
+85. [[Pi]] (~2 hours)
