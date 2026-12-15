@@ -52,4 +52,4 @@ This plan covers it. To see where Mermaid renders, skim the [list of integration
 - **[[Diagrams as code]]**: the technique that Mermaid is one of the main tools for.
 - **[[D2]]**: another diagrams-as-code tool, which uses the same layout engine as Mermaid.
 - **[[CALM]]**: supports diagrams as code, where CALM provides a model to validate against.
-- **[[FluxMarkdown]]**: previews Markdown files with Mermaid diagrams in macOS Finder.
+- **[[JSON Crack]]**: renders graphs from text too, but to explore data rather than to draw a specific diagram.

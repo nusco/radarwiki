@@ -45,6 +45,6 @@ This plan covers Node.js for a generalist. Its competitors have their own blips,
 ## Related blips
 
 - **[[JavaScript as a first class language]]**: the blip that asked teams to treat JavaScript as a real language, which Node.js brought to the server.
-- **[[SASS, SCSS, LESS, and Stylus]]**: the January 2014 version suggests Node.js for development tasks such as compiling SASS and LESS.
 - **[[Deno]]**: the runtime that Node's creator started to fix its design mistakes.
 - **[[Bun]]**: a faster JavaScript runtime that aims to replace Node.js.
+- **[[Node overload]]**: the Radar's warning against choosing Node.js by default, without considering alternatives.

@@ -39,3 +39,4 @@ This plan covers it. The tooling problem that polyglot programming created, edit
 - **[[Polyglot development environments]]**: the tools that a codebase in many languages needs, which the Radar was skeptical about at the time.
 - **[[Polyglot Persistence]]**: the same idea, applied to choosing a different database for each job.
 - **[[JVM as platform]]**: the platform that made mixing languages in one application easy, at the time of the blip.
+- **[[Node overload]]**: the Radar's warning against using Node.js everywhere just to have one language.

@@ -40,5 +40,6 @@ The multi-agent frameworks that the blip names, AutoGen and CrewAI, are left out
 ## Related blips
 
 - **[[ReAct prompting]]**: the reason-then-act pattern behind the loop that these agents run.
-- **[[Prompt engineering]]**: its 2025 blip recommends refining prompt templates when you build agentic applications.
 - **[[LangGraph]]**: the library the October 2024 blip suggests for more control over how agents interact.
+- **[[CrewAI]]**: a framework for building teams of agents that collaborate on a task.
+- **[[Arize Phoenix]]**: an observability platform for tracing and evaluating agentic applications.

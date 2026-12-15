@@ -35,6 +35,13 @@ Unlike AI-generated courses, the plans in RadarWiki point to material created by
 
 ### My Backlog
 
+**Keep the README's status current**
+As a learner, I want the README's "Current Status" to always say which Radar editions the wiki covers, so that I know which blips I'll find a page for.
+- [ ] Whenever the Wikimaster adds or removes pages, it updates the README's "Current Status" in the same change if the coverage it describes has changed: for example, after generating every blip of an edition, or after downloading a new edition whose blips have no pages yet.
+- [ ] Notes for refinement:
+  - Step 5 of "Keeping up with the Radar" in the radarwiki skill says to set the README's "Up to date with the Thoughtworks Radar…" sentence, but the README has no such sentence. "Current Status" plays that role. Is it one sentence or two?
+  - What should "Current Status" say about partial coverage, such as pages added for a learning path from editions that aren't complete? Today it lists only complete editions.
+
 **Show learning time in index pages**
 As a learner, I want to see each page's estimated learning time next to its blip in index pages such as "Blips by year", so that I can pick a topic that fits the time I have.
 - [ ] Each blip in "Blips by year" (and in the future, other index pages) shows its page's **Time** after its name, like "Act (45m)" or "MCP by default (2h 15m)".

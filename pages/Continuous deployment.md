@@ -45,3 +45,4 @@ This plan covers the idea and the debate. Deploying without a manual gate depend
 - **[[Build pipelines]]**: continuous deployment extends the build pipeline into production.
 - **[[Continuous Delivery (CD)]]**: the practice the blip contrasts with continuous deployment: always ready to deploy, but deployed on demand.
 - **[[Decoupling deployment from release]]**: feature toggles and similar techniques let you deploy every change without releasing it to users.
+- **[[Railway]]**: a deployment platform that integrates well with continuous deployment.

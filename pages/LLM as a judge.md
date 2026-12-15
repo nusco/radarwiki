@@ -45,3 +45,4 @@ This plan covers it. Evaluating without a judge of correctness, by measuring how
 
 - **[[DeepEval]]**: an evaluation framework whose metrics are mostly graded by LLM judges.
 - **[[LLM evaluation using semantic entropy]]**: an evaluation approach that doesn't need a judge to decide what's correct.
+- **[[Reasoning models]]**: suited to being judges, since they can explain their judgments through their reasoning.

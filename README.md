@@ -21,7 +21,7 @@ To **make the wiki your own**:
 
 ## Current Status
 
-At the moment, the Wiki contains every blip from the latest three Radars (volume 33, November 2025, to volume 35, November 2026) and from the first seven (volume 1, January 2010, to volume 7, October 2012).
+At the moment, the Wiki contains every blip from the latest four Radars (volume 32, April 2025, to volume 35, November 2026) and from the first seven (volume 1, January 2010, to volume 7, October 2012).
 
 I'll add blips from older radars as I work on the skill files. You can skip past me if you want, and ask your agent to generate any course you need. Just give it a [blip from any Radar edition](https://www.thoughtworks.com/radar/search).
 

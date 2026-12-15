@@ -459,29 +459,32 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 </details>
 
 <details>
-<summary>2015 (4)</summary>
+<summary>2015 (5)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/React JS.md" href="pages/React%20JS.md">React JS</a></li>
 <li><a class="internal-link" data-href="pages/React Native.md" href="pages/React%20Native.md">React Native</a></li>
+<li><a class="internal-link" data-href="pages/SAFe™.md" href="pages/SAFe%E2%84%A2.md">SAFe™</a></li>
 <li><a class="internal-link" data-href="pages/Threat modeling.md" href="pages/Threat%20modeling.md">Threat modeling</a></li>
 <li><a class="internal-link" data-href="pages/TLA+.md" href="pages/TLA%2B.md">TLA+</a></li>
 </ul>
 </details>
 
 <details>
-<summary>2016 (5)</summary>
+<summary>2016 (6)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/Phoenix.md" href="pages/Phoenix.md">Phoenix</a></li>
 <li><a class="internal-link" data-href="pages/React JS.md" href="pages/React%20JS.md">React JS</a></li>
 <li><a class="internal-link" data-href="pages/React Native.md" href="pages/React%20Native.md">React Native</a></li>
+<li><a class="internal-link" data-href="pages/SAFe™.md" href="pages/SAFe%E2%84%A2.md">SAFe™</a></li>
 <li><a class="internal-link" data-href="pages/Threat modeling.md" href="pages/Threat%20modeling.md">Threat modeling</a></li>
 <li><a class="internal-link" data-href="pages/Zipkin.md" href="pages/Zipkin.md">Zipkin</a></li>
 </ul>
 </details>
 
 <details>
-<summary>2017 (1)</summary>
+<summary>2017 (2)</summary>
 <ul>
+<li><a class="internal-link" data-href="pages/OpenTelemetry.md" href="pages/OpenTelemetry.md">OpenTelemetry</a></li>
 <li><a class="internal-link" data-href="pages/Phoenix.md" href="pages/Phoenix.md">Phoenix</a></li>
 </ul>
 </details>
@@ -497,18 +500,21 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 </details>
 
 <details>
-<summary>2019 (2)</summary>
+<summary>2019 (3)</summary>
 <ul>
+<li><a class="internal-link" data-href="pages/Deno.md" href="pages/Deno.md">Deno</a></li>
 <li><a class="internal-link" data-href="pages/DORA metrics.md" href="pages/DORA%20metrics.md">DORA metrics</a></li>
 <li><a class="internal-link" data-href="pages/Polyglot programming.md" href="pages/Polyglot%20programming.md">Polyglot programming</a></li>
 </ul>
 </details>
 
 <details>
-<summary>2020 (6)</summary>
+<summary>2020 (8)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/Fastify.md" href="pages/Fastify.md">Fastify</a></li>
 <li><a class="internal-link" data-href="pages/Infrastructure as code.md" href="pages/Infrastructure%20as%20code.md">Infrastructure as code</a></li>
+<li><a class="internal-link" data-href="pages/Node overload.md" href="pages/Node%20overload.md">Node overload</a></li>
+<li><a class="internal-link" data-href="pages/OpenTelemetry.md" href="pages/OpenTelemetry.md">OpenTelemetry</a></li>
 <li><a class="internal-link" data-href="pages/pnpm.md" href="pages/pnpm.md">pnpm</a></li>
 <li><a class="internal-link" data-href="pages/Svelte.md" href="pages/Svelte.md">Svelte</a></li>
 <li><a class="internal-link" data-href="pages/Use 'remote native' processes and approaches.md" href="pages/Use%20%27remote%20native%27%20processes%20and%20approaches.md">Use "remote native" processes and approaches</a></li>
@@ -517,27 +523,36 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 </details>
 
 <details>
-<summary>2021 (7)</summary>
+<summary>2021 (14)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/Axe-core.md" href="pages/Axe-core.md">Axe-core</a></li>
 <li><a class="internal-link" data-href="pages/ClickHouse.md" href="pages/ClickHouse.md">ClickHouse</a></li>
 <li><a class="internal-link" data-href="pages/Crossplane.md" href="pages/Crossplane.md">Crossplane</a></li>
 <li><a class="internal-link" data-href="pages/DORA metrics.md" href="pages/DORA%20metrics.md">DORA metrics</a></li>
+<li><a class="internal-link" data-href="pages/Module Federation.md" href="pages/Module%20Federation.md">Module Federation</a></li>
 <li><a class="internal-link" data-href="pages/Pydantic.md" href="pages/Pydantic.md">Pydantic</a></li>
+<li><a class="internal-link" data-href="pages/React Hook Form.md" href="pages/React%20Hook%20Form.md">React Hook Form</a></li>
+<li><a class="internal-link" data-href="pages/SAFe™.md" href="pages/SAFe%E2%84%A2.md">SAFe™</a></li>
+<li><a class="internal-link" data-href="pages/Software Bill of Materials.md" href="pages/Software%20Bill%20of%20Materials.md">Software Bill of Materials</a></li>
 <li><a class="internal-link" data-href="pages/Tauri.md" href="pages/Tauri.md">Tauri</a></li>
+<li><a class="internal-link" data-href="pages/Tuple.md" href="pages/Tuple.md">Tuple</a></li>
+<li><a class="internal-link" data-href="pages/Vite.md" href="pages/Vite.md">Vite</a></li>
+<li><a class="internal-link" data-href="pages/Weights &amp; Biases.md" href="pages/Weights%20%26%20Biases.md">Weights &amp; Biases</a></li>
 <li><a class="internal-link" data-href="pages/Zero trust architecture.md" href="pages/Zero%20trust%20architecture.md">Zero trust architecture</a></li>
 </ul>
 </details>
 
 <details>
-<summary>2022 (10)</summary>
+<summary>2022 (12)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/Apache Iceberg.md" href="pages/Apache%20Iceberg.md">Apache Iceberg</a></li>
 <li><a class="internal-link" data-href="pages/Couchbase.md" href="pages/Couchbase.md">Couchbase</a></li>
 <li><a class="internal-link" data-href="pages/DORA metrics.md" href="pages/DORA%20metrics.md">DORA metrics</a></li>
+<li><a class="internal-link" data-href="pages/GitLab CI-CD.md" href="pages/GitLab%20CI-CD.md">GitLab CI/CD</a></li>
 <li><a class="internal-link" data-href="pages/Path-to-production mapping.md" href="pages/Path-to-production%20mapping.md">Path-to-production mapping</a></li>
 <li><a class="internal-link" data-href="pages/Server-driven UI.md" href="pages/Server-driven%20UI.md">Server-driven UI</a></li>
 <li><a class="internal-link" data-href="pages/Service mesh without sidecar.md" href="pages/Service%20mesh%20without%20sidecar.md">Service mesh without sidecar</a></li>
+<li><a class="internal-link" data-href="pages/Software Bill of Materials.md" href="pages/Software%20Bill%20of%20Materials.md">Software Bill of Materials</a></li>
 <li><a class="internal-link" data-href="pages/Svelte.md" href="pages/Svelte.md">Svelte</a></li>
 <li><a class="internal-link" data-href="pages/Temporal.md" href="pages/Temporal.md">Temporal</a></li>
 <li><a class="internal-link" data-href="pages/Threat modeling.md" href="pages/Threat%20modeling.md">Threat modeling</a></li>
@@ -546,22 +561,29 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 </details>
 
 <details>
-<summary>2023 (9)</summary>
+<summary>2023 (16)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/Arm in the cloud.md" href="pages/Arm%20in%20the%20cloud.md">Arm in the cloud</a></li>
+<li><a class="internal-link" data-href="pages/Dapr.md" href="pages/Dapr.md">Dapr</a></li>
 <li><a class="internal-link" data-href="pages/Dart.md" href="pages/Dart.md">Dart</a></li>
+<li><a class="internal-link" data-href="pages/Data product thinking.md" href="pages/Data%20product%20thinking.md">Data product thinking</a></li>
 <li><a class="internal-link" data-href="pages/LLM-powered autonomous agents.md" href="pages/LLM-powered%20autonomous%20agents.md">LLM-powered autonomous agents</a></li>
 <li><a class="internal-link" data-href="pages/Mermaid.md" href="pages/Mermaid.md">Mermaid</a></li>
+<li><a class="internal-link" data-href="pages/OpenRewrite.md" href="pages/OpenRewrite.md">OpenRewrite</a></li>
+<li><a class="internal-link" data-href="pages/OpenTelemetry.md" href="pages/OpenTelemetry.md">OpenTelemetry</a></li>
 <li><a class="internal-link" data-href="pages/Passkeys.md" href="pages/Passkeys.md">Passkeys</a></li>
 <li><a class="internal-link" data-href="pages/Prompt engineering.md" href="pages/Prompt%20engineering.md">Prompt engineering</a></li>
 <li><a class="internal-link" data-href="pages/Promptfoo.md" href="pages/Promptfoo.md">Promptfoo</a></li>
 <li><a class="internal-link" data-href="pages/SolidJS.md" href="pages/SolidJS.md">SolidJS</a></li>
+<li><a class="internal-link" data-href="pages/Trino.md" href="pages/Trino.md">Trino</a></li>
+<li><a class="internal-link" data-href="pages/Turborepo.md" href="pages/Turborepo.md">Turborepo</a></li>
+<li><a class="internal-link" data-href="pages/Vite.md" href="pages/Vite.md">Vite</a></li>
 <li><a class="internal-link" data-href="pages/Zero trust security for CI-CD.md" href="pages/Zero%20trust%20security%20for%20CI-CD.md">Zero trust security for CI/CD</a></li>
 </ul>
 </details>
 
 <details>
-<summary>2024 (23)</summary>
+<summary>2024 (29)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/Arm in the cloud.md" href="pages/Arm%20in%20the%20cloud.md">Arm in the cloud</a></li>
 <li><a class="internal-link" data-href="pages/ClickHouse.md" href="pages/ClickHouse.md">ClickHouse</a></li>
@@ -569,6 +591,7 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/Continuous compliance.md" href="pages/Continuous%20compliance.md">Continuous compliance</a></li>
 <li><a class="internal-link" data-href="pages/Continuous deployment.md" href="pages/Continuous%20deployment.md">Continuous deployment</a></li>
 <li><a class="internal-link" data-href="pages/Cursor.md" href="pages/Cursor.md">Cursor</a></li>
+<li><a class="internal-link" data-href="pages/Databricks Delta Live Tables.md" href="pages/Databricks%20Delta%20Live%20Tables.md">Databricks Delta Live Tables</a></li>
 <li><a class="internal-link" data-href="pages/Declarative Automation Bundles.md" href="pages/Declarative%20Automation%20Bundles.md">Declarative Automation Bundles</a></li>
 <li><a class="internal-link" data-href="pages/DeepEval.md" href="pages/DeepEval.md">DeepEval</a></li>
 <li><a class="internal-link" data-href="pages/Langfuse.md" href="pages/Langfuse.md">Langfuse</a></li>
@@ -578,21 +601,27 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/mise.md" href="pages/mise.md">mise</a></li>
 <li><a class="internal-link" data-href="pages/NeMo Guardrails.md" href="pages/NeMo%20Guardrails.md">NeMo Guardrails</a></li>
 <li><a class="internal-link" data-href="pages/Passkeys.md" href="pages/Passkeys.md">Passkeys</a></li>
+<li><a class="internal-link" data-href="pages/Renovate.md" href="pages/Renovate.md">Renovate</a></li>
 <li><a class="internal-link" data-href="pages/Replacing pair programming with AI.md" href="pages/Replacing%20pair%20programming%20with%20AI.md">Replacing pair programming with AI</a></li>
 <li><a class="internal-link" data-href="pages/Small language models.md" href="pages/Small%20language%20models.md">Small language models</a></li>
 <li><a class="internal-link" data-href="pages/Software engineering agents.md" href="pages/Software%20engineering%20agents.md">Software engineering agents</a></li>
 <li><a class="internal-link" data-href="pages/Structured output from LLMs.md" href="pages/Structured%20output%20from%20LLMs.md">Structured output from LLMs</a></li>
+<li><a class="internal-link" data-href="pages/System Initiative.md" href="pages/System%20Initiative.md">System Initiative</a></li>
 <li><a class="internal-link" data-href="pages/Text to SQL.md" href="pages/Text%20to%20SQL.md">Text to SQL</a></li>
+<li><a class="internal-link" data-href="pages/Unblocked.md" href="pages/Unblocked.md">Unblocked</a></li>
 <li><a class="internal-link" data-href="pages/Using GenAI to understand legacy codebases.md" href="pages/Using%20GenAI%20to%20understand%20legacy%20codebases.md">Using GenAI to understand legacy codebases</a></li>
+<li><a class="internal-link" data-href="pages/uv.md" href="pages/uv.md">uv</a></li>
 <li><a class="internal-link" data-href="pages/vLLM.md" href="pages/vLLM.md">vLLM</a></li>
 <li><a class="internal-link" data-href="pages/Warp.md" href="pages/Warp.md">Warp</a></li>
+<li><a class="internal-link" data-href="pages/Weights &amp; Biases.md" href="pages/Weights%20%26%20Biases.md">Weights &amp; Biases</a></li>
 </ul>
 </details>
 
 <details>
-<summary>2025 (122)</summary>
+<summary>2025 (203)</summary>
 <ul>
 <li><a class="internal-link" data-href="pages/dotNET Aspire.md" href="pages/dotNET%20Aspire.md">.NET Aspire</a></li>
+<li><a class="internal-link" data-href="pages/ABsmartly.md" href="pages/ABsmartly.md">ABsmartly</a></li>
 <li><a class="internal-link" data-href="pages/AG-UI Protocol.md" href="pages/AG-UI%20Protocol.md">AG-UI Protocol</a></li>
 <li><a class="internal-link" data-href="pages/Agent Development Kit (ADK).md" href="pages/Agent%20Development%20Kit%20%28ADK%29.md">Agent Development Kit (ADK)</a></li>
 <li><a class="internal-link" data-href="pages/Agent-to-Agent (A2A) Protocol.md" href="pages/Agent-to-Agent%20%28A2A%29%20Protocol.md">Agent-to-Agent (A2A) Protocol</a></li>
@@ -605,8 +634,13 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/AI-powered UI testing.md" href="pages/AI-powered%20UI%20testing.md">AI-powered UI testing</a></li>
 <li><a class="internal-link" data-href="pages/Amazon S3 Vectors.md" href="pages/Amazon%20S3%20Vectors.md">Amazon S3 Vectors</a></li>
 <li><a class="internal-link" data-href="pages/Anchoring coding agents to a reference application.md" href="pages/Anchoring%20coding%20agents%20to%20a%20reference%20application.md">Anchoring coding agents to a reference application</a></li>
+<li><a class="internal-link" data-href="pages/Android XR SDK.md" href="pages/Android%20XR%20SDK.md">Android XR SDK</a></li>
+<li><a class="internal-link" data-href="pages/AnythingLLM.md" href="pages/AnythingLLM.md">AnythingLLM</a></li>
 <li><a class="internal-link" data-href="pages/Apache Paimon.md" href="pages/Apache%20Paimon.md">Apache Paimon</a></li>
+<li><a class="internal-link" data-href="pages/API request collection as API product artifact.md" href="pages/API%20request%20collection%20as%20API%20product%20artifact.md">API request collection as API product artifact</a></li>
+<li><a class="internal-link" data-href="pages/Architecture advice process.md" href="pages/Architecture%20advice%20process.md">Architecture advice process</a></li>
 <li><a class="internal-link" data-href="pages/Ardoq.md" href="pages/Ardoq.md">Ardoq</a></li>
+<li><a class="internal-link" data-href="pages/Arize Phoenix.md" href="pages/Arize%20Phoenix.md">Arize Phoenix</a></li>
 <li><a class="internal-link" data-href="pages/Arm in the cloud.md" href="pages/Arm%20in%20the%20cloud.md">Arm in the cloud</a></li>
 <li><a class="internal-link" data-href="pages/assistant-ui.md" href="pages/assistant-ui.md">assistant-ui</a></li>
 <li><a class="internal-link" data-href="pages/Augment Code.md" href="pages/Augment%20Code.md">Augment Code</a></li>
@@ -615,42 +649,73 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/Barman.md" href="pages/Barman.md">Barman</a></li>
 <li><a class="internal-link" data-href="pages/Browser Use.md" href="pages/Browser%20Use.md">Browser Use</a></li>
 <li><a class="internal-link" data-href="pages/Capacity-driven development.md" href="pages/Capacity-driven%20development.md">Capacity-driven development</a></li>
+<li><a class="internal-link" data-href="pages/Chainloop.md" href="pages/Chainloop.md">Chainloop</a></li>
 <li><a class="internal-link" data-href="pages/Claude Code.md" href="pages/Claude%20Code.md">Claude Code</a></li>
+<li><a class="internal-link" data-href="pages/Claude Sonnet.md" href="pages/Claude%20Sonnet.md">Claude Sonnet</a></li>
 <li><a class="internal-link" data-href="pages/Cleanlab.md" href="pages/Cleanlab.md">Cleanlab</a></li>
 <li><a class="internal-link" data-href="pages/ClickHouse.md" href="pages/ClickHouse.md">ClickHouse</a></li>
+<li><a class="internal-link" data-href="pages/Cline.md" href="pages/Cline.md">Cline</a></li>
 <li><a class="internal-link" data-href="pages/CloudNativePG.md" href="pages/CloudNativePG.md">CloudNativePG</a></li>
 <li><a class="internal-link" data-href="pages/Coder.md" href="pages/Coder.md">Coder</a></li>
+<li><a class="internal-link" data-href="pages/Competence envelope as a model for understanding system failures.md" href="pages/Competence%20envelope%20as%20a%20model%20for%20understanding%20system%20failures.md">Competence envelope as a model for understanding system failures</a></li>
 <li><a class="internal-link" data-href="pages/Complacency with AI-generated code.md" href="pages/Complacency%20with%20AI-generated%20code.md">Complacency with AI-generated code</a></li>
 <li><a class="internal-link" data-href="pages/Context engineering.md" href="pages/Context%20engineering.md">Context engineering</a></li>
 <li><a class="internal-link" data-href="pages/Context7.md" href="pages/Context7.md">Context7</a></li>
 <li><a class="internal-link" data-href="pages/Continuous compliance.md" href="pages/Continuous%20compliance.md">Continuous compliance</a></li>
+<li><a class="internal-link" data-href="pages/CrewAI.md" href="pages/CrewAI.md">CrewAI</a></li>
 <li><a class="internal-link" data-href="pages/Crossplane.md" href="pages/Crossplane.md">Crossplane</a></li>
 <li><a class="internal-link" data-href="pages/Curated shared instructions for software teams.md" href="pages/Curated%20shared%20instructions%20for%20software%20teams.md">Curated shared instructions for software teams</a></li>
 <li><a class="internal-link" data-href="pages/Cursor.md" href="pages/Cursor.md">Cursor</a></li>
+<li><a class="internal-link" data-href="pages/D2.md" href="pages/D2.md">D2</a></li>
+<li><a class="internal-link" data-href="pages/Dapr.md" href="pages/Dapr.md">Dapr</a></li>
 <li><a class="internal-link" data-href="pages/Data Contract CLI.md" href="pages/Data%20Contract%20CLI.md">Data Contract CLI</a></li>
+<li><a class="internal-link" data-href="pages/Data product thinking.md" href="pages/Data%20product%20thinking.md">Data product thinking</a></li>
 <li><a class="internal-link" data-href="pages/Databricks Assistant.md" href="pages/Databricks%20Assistant.md">Databricks Assistant</a></li>
+<li><a class="internal-link" data-href="pages/Databricks Delta Live Tables.md" href="pages/Databricks%20Delta%20Live%20Tables.md">Databricks Delta Live Tables</a></li>
 <li><a class="internal-link" data-href="pages/DataDog LLM Observability.md" href="pages/DataDog%20LLM%20Observability.md">DataDog LLM Observability</a></li>
 <li><a class="internal-link" data-href="pages/DeepEval.md" href="pages/DeepEval.md">DeepEval</a></li>
+<li><a class="internal-link" data-href="pages/Deepseek R1.md" href="pages/Deepseek%20R1.md">Deepseek R1</a></li>
 <li><a class="internal-link" data-href="pages/DeepSpeed.md" href="pages/DeepSpeed.md">DeepSpeed</a></li>
 <li><a class="internal-link" data-href="pages/Delta Lake liquid clustering.md" href="pages/Delta%20Lake%20liquid%20clustering.md">Delta Lake liquid clustering</a></li>
 <li><a class="internal-link" data-href="pages/Delta Sharing.md" href="pages/Delta%20Sharing.md">Delta Sharing</a></li>
+<li><a class="internal-link" data-href="pages/Deno.md" href="pages/Deno.md">Deno</a></li>
 <li><a class="internal-link" data-href="pages/Docling.md" href="pages/Docling.md">Docling</a></li>
 <li><a class="internal-link" data-href="pages/Dovetail.md" href="pages/Dovetail.md">Dovetail</a></li>
 <li><a class="internal-link" data-href="pages/Drizzle.md" href="pages/Drizzle.md">Drizzle</a></li>
 <li><a class="internal-link" data-href="pages/E2B.md" href="pages/E2B.md">E2B</a></li>
+<li><a class="internal-link" data-href="pages/Effect.md" href="pages/Effect.md">Effect</a></li>
+<li><a class="internal-link" data-href="pages/ElysiaJs.md" href="pages/ElysiaJs.md">ElysiaJs</a></li>
+<li><a class="internal-link" data-href="pages/FastGraphRAG.md" href="pages/FastGraphRAG.md">FastGraphRAG</a></li>
 <li><a class="internal-link" data-href="pages/Fastify.md" href="pages/Fastify.md">Fastify</a></li>
 <li><a class="internal-link" data-href="pages/FastMCP.md" href="pages/FastMCP.md">FastMCP</a></li>
+<li><a class="internal-link" data-href="pages/Fuzz testing.md" href="pages/Fuzz%20testing.md">Fuzz testing</a></li>
+<li><a class="internal-link" data-href="pages/Gemma Scope.md" href="pages/Gemma%20Scope.md">Gemma Scope</a></li>
 <li><a class="internal-link" data-href="pages/GenAI for forward engineering.md" href="pages/GenAI%20for%20forward%20engineering.md">GenAI for forward engineering</a></li>
+<li><a class="internal-link" data-href="pages/GitLab CI-CD.md" href="pages/GitLab%20CI-CD.md">GitLab CI/CD</a></li>
+<li><a class="internal-link" data-href="pages/Gleam.md" href="pages/Gleam.md">Gleam</a></li>
+<li><a class="internal-link" data-href="pages/GoFr.md" href="pages/GoFr.md">GoFr</a></li>
+<li><a class="internal-link" data-href="pages/Grafana Alloy.md" href="pages/Grafana%20Alloy.md">Grafana Alloy</a></li>
+<li><a class="internal-link" data-href="pages/Grafana Loki.md" href="pages/Grafana%20Loki.md">Grafana Loki</a></li>
+<li><a class="internal-link" data-href="pages/Grafana Tempo.md" href="pages/Grafana%20Tempo.md">Grafana Tempo</a></li>
 <li><a class="internal-link" data-href="pages/Graft.md" href="pages/Graft.md">Graft</a></li>
 <li><a class="internal-link" data-href="pages/Graphiti.md" href="pages/Graphiti.md">Graphiti</a></li>
 <li><a class="internal-link" data-href="pages/GraphQL as data access pattern for LLMs.md" href="pages/GraphQL%20as%20data%20access%20pattern%20for%20LLMs.md">GraphQL as data access pattern for LLMs</a></li>
+<li><a class="internal-link" data-href="pages/GraphRAG.md" href="pages/GraphRAG.md">GraphRAG</a></li>
 <li><a class="internal-link" data-href="pages/groundcover.md" href="pages/groundcover.md">groundcover</a></li>
+<li><a class="internal-link" data-href="pages/Hasura GraphQL engine.md" href="pages/Hasura%20GraphQL%20engine.md">Hasura GraphQL engine</a></li>
+<li><a class="internal-link" data-href="pages/Helicone.md" href="pages/Helicone.md">Helicone</a></li>
 <li><a class="internal-link" data-href="pages/Helix editor.md" href="pages/Helix%20editor.md">Helix editor</a></li>
 <li><a class="internal-link" data-href="pages/Hoppscotch.md" href="pages/Hoppscotch.md">Hoppscotch</a></li>
+<li><a class="internal-link" data-href="pages/Humanloop.md" href="pages/Humanloop.md">Humanloop</a></li>
+<li><a class="internal-link" data-href="pages/Hurl.md" href="pages/Hurl.md">Hurl</a></li>
 <li><a class="internal-link" data-href="pages/Java post-quantum cryptography.md" href="pages/Java%20post-quantum%20cryptography.md">Java post-quantum cryptography</a></li>
+<li><a class="internal-link" data-href="pages/JSON Crack.md" href="pages/JSON%20Crack.md">JSON Crack</a></li>
+<li><a class="internal-link" data-href="pages/Jujutsu.md" href="pages/Jujutsu.md">Jujutsu</a></li>
+<li><a class="internal-link" data-href="pages/Just-in-time privileged access management.md" href="pages/Just-in-time%20privileged%20access%20management.md">Just-in-time privileged access management</a></li>
 <li><a class="internal-link" data-href="pages/Kagent.md" href="pages/Kagent.md">Kagent</a></li>
 <li><a class="internal-link" data-href="pages/Karmada.md" href="pages/Karmada.md">Karmada</a></li>
 <li><a class="internal-link" data-href="pages/Knowledge flows over knowledge stocks.md" href="pages/Knowledge%20flows%20over%20knowledge%20stocks.md">Knowledge flows over knowledge stocks</a></li>
+<li><a class="internal-link" data-href="pages/kubenetmon.md" href="pages/kubenetmon.md">kubenetmon</a></li>
 <li><a class="internal-link" data-href="pages/Kueue.md" href="pages/Kueue.md">Kueue</a></li>
 <li><a class="internal-link" data-href="pages/Langdock.md" href="pages/Langdock.md">Langdock</a></li>
 <li><a class="internal-link" data-href="pages/LangExtract.md" href="pages/LangExtract.md">LangExtract</a></li>
@@ -661,59 +726,103 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/LLM as a judge.md" href="pages/LLM%20as%20a%20judge.md">LLM as a judge</a></li>
 <li><a class="internal-link" data-href="pages/LMCache.md" href="pages/LMCache.md">LMCache</a></li>
 <li><a class="internal-link" data-href="pages/Local coding models.md" href="pages/Local%20coding%20models.md">Local coding models</a></li>
+<li><a class="internal-link" data-href="pages/MailSlurp.md" href="pages/MailSlurp.md">MailSlurp</a></li>
+<li><a class="internal-link" data-href="pages/MarkItDown.md" href="pages/MarkItDown.md">MarkItDown</a></li>
 <li><a class="internal-link" data-href="pages/Mem0.md" href="pages/Mem0.md">Mem0</a></li>
+<li><a class="internal-link" data-href="pages/Mergiraf.md" href="pages/Mergiraf.md">Mergiraf</a></li>
+<li><a class="internal-link" data-href="pages/Metabase.md" href="pages/Metabase.md">Metabase</a></li>
 <li><a class="internal-link" data-href="pages/MLForecast.md" href="pages/MLForecast.md">MLForecast</a></li>
 <li><a class="internal-link" data-href="pages/Model Context Protocol (MCP).md" href="pages/Model%20Context%20Protocol%20%28MCP%29.md">Model Context Protocol (MCP)</a></li>
+<li><a class="internal-link" data-href="pages/Model distillation.md" href="pages/Model%20distillation.md">Model distillation</a></li>
+<li><a class="internal-link" data-href="pages/ModernBERT.md" href="pages/ModernBERT.md">ModernBERT</a></li>
+<li><a class="internal-link" data-href="pages/Module Federation.md" href="pages/Module%20Federation.md">Module Federation</a></li>
 <li><a class="internal-link" data-href="pages/n8n.md" href="pages/n8n.md">n8n</a></li>
 <li><a class="internal-link" data-href="pages/Naive API-to-MCP conversion.md" href="pages/Naive%20API-to-MCP%20conversion.md">Naive API-to-MCP conversion</a></li>
 <li><a class="internal-link" data-href="pages/NeMo Guardrails.md" href="pages/NeMo%20Guardrails.md">NeMo Guardrails</a></li>
+<li><a class="internal-link" data-href="pages/Node overload.md" href="pages/Node%20overload.md">Node overload</a></li>
 <li><a class="internal-link" data-href="pages/Nuxt.md" href="pages/Nuxt.md">Nuxt</a></li>
 <li><a class="internal-link" data-href="pages/NVIDIA DCGM Exporter.md" href="pages/NVIDIA%20DCGM%20Exporter.md">NVIDIA DCGM Exporter</a></li>
+<li><a class="internal-link" data-href="pages/Nyx.md" href="pages/Nyx.md">Nyx</a></li>
 <li><a class="internal-link" data-href="pages/On-device information retrieval.md" href="pages/On-device%20information%20retrieval.md">On-device information retrieval</a></li>
 <li><a class="internal-link" data-href="pages/Open Security Control Assessment Language (OSCAL).md" href="pages/Open%20Security%20Control%20Assessment%20Language%20%28OSCAL%29.md">Open Security Control Assessment Language (OSCAL)</a></li>
+<li><a class="internal-link" data-href="pages/Open WebUI.md" href="pages/Open%20WebUI.md">Open WebUI</a></li>
 <li><a class="internal-link" data-href="pages/OpenFeature.md" href="pages/OpenFeature.md">OpenFeature</a></li>
 <li><a class="internal-link" data-href="pages/OpenInference.md" href="pages/OpenInference.md">OpenInference</a></li>
+<li><a class="internal-link" data-href="pages/OpenRewrite.md" href="pages/OpenRewrite.md">OpenRewrite</a></li>
+<li><a class="internal-link" data-href="pages/OpenRouter.md" href="pages/OpenRouter.md">OpenRouter</a></li>
+<li><a class="internal-link" data-href="pages/OpenTelemetry.md" href="pages/OpenTelemetry.md">OpenTelemetry</a></li>
 <li><a class="internal-link" data-href="pages/OpenThread.md" href="pages/OpenThread.md">OpenThread</a></li>
 <li><a class="internal-link" data-href="pages/oRPC.md" href="pages/oRPC.md">oRPC</a></li>
 <li><a class="internal-link" data-href="pages/Oxide.md" href="pages/Oxide.md">Oxide</a></li>
+<li><a class="internal-link" data-href="pages/pg_mooncake.md" href="pages/pg_mooncake.md">pg_mooncake</a></li>
 <li><a class="internal-link" data-href="pages/Phoenix.md" href="pages/Phoenix.md">Phoenix</a></li>
+<li><a class="internal-link" data-href="pages/Plerion.md" href="pages/Plerion.md">Plerion</a></li>
 <li><a class="internal-link" data-href="pages/pnpm.md" href="pages/pnpm.md">pnpm</a></li>
 <li><a class="internal-link" data-href="pages/Power user for dbt.md" href="pages/Power%20user%20for%20dbt.md">Power user for dbt</a></li>
 <li><a class="internal-link" data-href="pages/Pre-commit hooks.md" href="pages/Pre-commit%20hooks.md">Pre-commit hooks</a></li>
 <li><a class="internal-link" data-href="pages/Presidio.md" href="pages/Presidio.md">Presidio</a></li>
+<li><a class="internal-link" data-href="pages/Prisma ORM.md" href="pages/Prisma%20ORM.md">Prisma ORM</a></li>
 <li><a class="internal-link" data-href="pages/Prompt engineering.md" href="pages/Prompt%20engineering.md">Prompt engineering</a></li>
 <li><a class="internal-link" data-href="pages/Pydantic.md" href="pages/Pydantic.md">Pydantic</a></li>
 <li><a class="internal-link" data-href="pages/Pydantic AI.md" href="pages/Pydantic%20AI.md">Pydantic AI</a></li>
+<li><a class="internal-link" data-href="pages/Railway.md" href="pages/Railway.md">Railway</a></li>
+<li><a class="internal-link" data-href="pages/React Hook Form.md" href="pages/React%20Hook%20Form.md">React Hook Form</a></li>
+<li><a class="internal-link" data-href="pages/Reasoning models.md" href="pages/Reasoning%20models.md">Reasoning models</a></li>
+<li><a class="internal-link" data-href="pages/Redactive.md" href="pages/Redactive.md">Redactive</a></li>
 <li><a class="internal-link" data-href="pages/RelationalAI.md" href="pages/RelationalAI.md">RelationalAI</a></li>
+<li><a class="internal-link" data-href="pages/Renovate.md" href="pages/Renovate.md">Renovate</a></li>
 <li><a class="internal-link" data-href="pages/Replacing pair programming with AI.md" href="pages/Replacing%20pair%20programming%20with%20AI.md">Replacing pair programming with AI</a></li>
 <li><a class="internal-link" data-href="pages/Restate.md" href="pages/Restate.md">Restate</a></li>
+<li><a class="internal-link" data-href="pages/Reverse ETL.md" href="pages/Reverse%20ETL.md">Reverse ETL</a></li>
+<li><a class="internal-link" data-href="pages/SAFe™.md" href="pages/SAFe%E2%84%A2.md">SAFe™</a></li>
 <li><a class="internal-link" data-href="pages/SAIF.md" href="pages/SAIF.md">SAIF</a></li>
 <li><a class="internal-link" data-href="pages/Self-serve UI prototyping with GenAI.md" href="pages/Self-serve%20UI%20prototyping%20with%20GenAI.md">Self-serve UI prototyping with GenAI</a></li>
 <li><a class="internal-link" data-href="pages/Serena.md" href="pages/Serena.md">Serena</a></li>
 <li><a class="internal-link" data-href="pages/Service mesh without sidecar.md" href="pages/Service%20mesh%20without%20sidecar.md">Service mesh without sidecar</a></li>
 <li><a class="internal-link" data-href="pages/SkyPilot.md" href="pages/SkyPilot.md">SkyPilot</a></li>
 <li><a class="internal-link" data-href="pages/Small language models.md" href="pages/Small%20language%20models.md">Small language models</a></li>
+<li><a class="internal-link" data-href="pages/Software Bill of Materials.md" href="pages/Software%20Bill%20of%20Materials.md">Software Bill of Materials</a></li>
 <li><a class="internal-link" data-href="pages/Software engineering agents.md" href="pages/Software%20engineering%20agents.md">Software engineering agents</a></li>
 <li><a class="internal-link" data-href="pages/Spec-driven development.md" href="pages/Spec-driven%20development.md">Spec-driven development</a></li>
 <li><a class="internal-link" data-href="pages/Standalone data engineering teams.md" href="pages/Standalone%20data%20engineering%20teams.md">Standalone data engineering teams</a></li>
 <li><a class="internal-link" data-href="pages/StarRocks.md" href="pages/StarRocks.md">StarRocks</a></li>
 <li><a class="internal-link" data-href="pages/Structured output from LLMs.md" href="pages/Structured%20output%20from%20LLMs.md">Structured output from LLMs</a></li>
+<li><a class="internal-link" data-href="pages/Supabase.md" href="pages/Supabase.md">Supabase</a></li>
 <li><a class="internal-link" data-href="pages/SweetPad.md" href="pages/SweetPad.md">SweetPad</a></li>
+<li><a class="internal-link" data-href="pages/Swift for resource-constrained applications.md" href="pages/Swift%20for%20resource-constrained%20applications.md">Swift for resource-constrained applications</a></li>
+<li><a class="internal-link" data-href="pages/Synthesized.md" href="pages/Synthesized.md">Synthesized</a></li>
+<li><a class="internal-link" data-href="pages/System Initiative.md" href="pages/System%20Initiative.md">System Initiative</a></li>
+<li><a class="internal-link" data-href="pages/TabPFN.md" href="pages/TabPFN.md">TabPFN</a></li>
+<li><a class="internal-link" data-href="pages/Tamagui.md" href="pages/Tamagui.md">Tamagui</a></li>
 <li><a class="internal-link" data-href="pages/Tape-Z (Tools for Assembly Program Exploration for Z-OS).md" href="pages/Tape-Z%20%28Tools%20for%20Assembly%20Program%20Exploration%20for%20Z-OS%29.md">Tape/Z (Tools for Assembly Program Exploration for Z/OS)</a></li>
 <li><a class="internal-link" data-href="pages/Tauri.md" href="pages/Tauri.md">Tauri</a></li>
 <li><a class="internal-link" data-href="pages/TCR (Test and Commit or Revert).md" href="pages/TCR%20%28Test%20and%20Commit%20or%20Revert%29.md">TCR (Test &amp;&amp; Commit || Revert)</a></li>
 <li><a class="internal-link" data-href="pages/Team of coding agents.md" href="pages/Team%20of%20coding%20agents.md">Team of coding agents</a></li>
 <li><a class="internal-link" data-href="pages/Text to SQL.md" href="pages/Text%20to%20SQL.md">Text to SQL</a></li>
 <li><a class="internal-link" data-href="pages/Threat modeling.md" href="pages/Threat%20modeling.md">Threat modeling</a></li>
+<li><a class="internal-link" data-href="pages/Tonic.ai.md" href="pages/Tonic.ai.md">Tonic.ai</a></li>
 <li><a class="internal-link" data-href="pages/Topology-aware scheduling.md" href="pages/Topology-aware%20scheduling.md">Topology-aware scheduling</a></li>
+<li><a class="internal-link" data-href="pages/torchtune.md" href="pages/torchtune.md">torchtune</a></li>
 <li><a class="internal-link" data-href="pages/Toxic flow analysis for AI.md" href="pages/Toxic%20flow%20analysis%20for%20AI.md">Toxic flow analysis for AI</a></li>
+<li><a class="internal-link" data-href="pages/Trino.md" href="pages/Trino.md">Trino</a></li>
+<li><a class="internal-link" data-href="pages/Tuple.md" href="pages/Tuple.md">Tuple</a></li>
+<li><a class="internal-link" data-href="pages/turbopuffer.md" href="pages/turbopuffer.md">turbopuffer</a></li>
+<li><a class="internal-link" data-href="pages/Turborepo.md" href="pages/Turborepo.md">Turborepo</a></li>
+<li><a class="internal-link" data-href="pages/Tyk hybrid API management.md" href="pages/Tyk%20hybrid%20API%20management.md">Tyk hybrid API management</a></li>
+<li><a class="internal-link" data-href="pages/Unblocked.md" href="pages/Unblocked.md">Unblocked</a></li>
 <li><a class="internal-link" data-href="pages/Uncloud.md" href="pages/Uncloud.md">Uncloud</a></li>
 <li><a class="internal-link" data-href="pages/Using GenAI to understand legacy codebases.md" href="pages/Using%20GenAI%20to%20understand%20legacy%20codebases.md">Using GenAI to understand legacy codebases</a></li>
+<li><a class="internal-link" data-href="pages/uv.md" href="pages/uv.md">uv</a></li>
 <li><a class="internal-link" data-href="pages/UX Pilot.md" href="pages/UX%20Pilot.md">UX Pilot</a></li>
 <li><a class="internal-link" data-href="pages/v0.md" href="pages/v0.md">v0</a></li>
 <li><a class="internal-link" data-href="pages/Valibot.md" href="pages/Valibot.md">Valibot</a></li>
+<li><a class="internal-link" data-href="pages/VectorChord.md" href="pages/VectorChord.md">VectorChord</a></li>
 <li><a class="internal-link" data-href="pages/Vercel AI SDK.md" href="pages/Vercel%20AI%20SDK.md">Vercel AI SDK</a></li>
+<li><a class="internal-link" data-href="pages/Vite.md" href="pages/Vite.md">Vite</a></li>
 <li><a class="internal-link" data-href="pages/vLLM.md" href="pages/vLLM.md">vLLM</a></li>
+<li><a class="internal-link" data-href="pages/Weights &amp; Biases.md" href="pages/Weights%20%26%20Biases.md">Weights &amp; Biases</a></li>
+<li><a class="internal-link" data-href="pages/Windsurf.md" href="pages/Windsurf.md">Windsurf</a></li>
+<li><a class="internal-link" data-href="pages/YOLO.md" href="pages/YOLO.md">YOLO</a></li>
 </ul>
 </details>
 
