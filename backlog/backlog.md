@@ -35,8 +35,11 @@ Unlike AI-generated courses, the plans in RadarWiki point to material created by
 
 ### My Backlog
 
-**Disambiguate names such as `AGENTS.md`**
-There is a file with that name in the project root. When the Wikimaster generates a link to the `AGENTS.md` blip from a path in `path`, clicking the link in Obsidian opens the project's AGENTS.md instead.
+**Fix: Disambiguate name-clashing links**
+There is a file named `AGENTS.md` in the project root. When the Wikimaster generates a link to the `AGENTS.md` blip from a page in `pages` or a path in `paths`, clicking the link in Obsidian opens the project's AGENTS.md instead.
+This needs fixing for `AGENTS.md` and any other similar cases.
+- [ ] A page whose name clashes with a project file gets a different file name, and is linked everywhere with the topic's name as the alias, as for illegal and long names. `AGENTS.md.md` becomes `AGENTS-md.md`, linked as `[[AGENTS-md|AGENTS.md]]`.
+- [ ] The same holds when a new project file's name clashes with an existing page: the page is renamed.
 
 **Show learning time in index pages**
 As a learner, I want to see each page's estimated learning time next to its blip in index pages such as "Blips by year", so that I can pick a topic that fits the time I have.
