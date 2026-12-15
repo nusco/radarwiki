@@ -35,7 +35,8 @@ description: How the RadarWiki works as a whole, whatever the page: the folder l
 
   Link these pages by their file name, with no alias.
 - **Keep file names within 100 characters**, so that paths stay well within the 260 characters Windows allows by default. When a topic's name would make a longer file name, shorten it as close to the topic's name as you can, and link the page everywhere with the topic's name as the alias, as you would for an illegal name.
-- **A topic always keeps the same file name.** Links can point to a page that doesn't exist yet, so before you pick a file name for an illegal or long name, search the pages for links that already show the topic's name as an alias, and reuse their file name.
+- **Don't clash with project files.** Obsidian resolves a link like `[[AGENTS.md]]` to a file with that exact name anywhere in the vault, such as the project's own `AGENTS.md`, before it looks at `AGENTS.md.md` in `pages/`. When a topic's name, or its name plus `.md`, matches the name of a file outside `pages/`, pick a different file name, usually by turning the dot into a dash, and link the page everywhere with the topic's name as the alias, as you would for an illegal name. For example, `AGENTS.md` is `AGENTS-md.md`, linked as `[[AGENTS-md|AGENTS.md]]`. The same holds the other way around: when you add a project file whose name matches an existing page, rename the page and update its links.
+- **A topic always keeps the same file name**, except when it has to be renamed because of a clash with a project file. Links can point to a page that doesn't exist yet, so before you pick a file name for an illegal, long or clashing name, search the pages for links that already show the topic's name as an alias, and reuse their file name.
 
 ## Wiki rules
 

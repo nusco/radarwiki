@@ -36,4 +36,4 @@ This plan covers it. Planning the work at team level, above Beads, is covered in
 ## Related blips
 
 - **[[Linear]]**: holds the work a team plans, while Beads holds the finer tasks agents create.
-- **[[AGENTS.md]]**: Beads writes instructions into it, which you should review.
+- **[[AGENTS-md|AGENTS.md]]**: Beads writes instructions into it, which you should review.

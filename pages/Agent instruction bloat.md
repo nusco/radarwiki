@@ -6,7 +6,7 @@
 - **Updated:** 2026-11-25
 - **Status:** #undone
 
-This plan builds on [[AGENTS.md]], where you wrote and pruned an instruction file.
+This plan builds on [[AGENTS-md|AGENTS.md]], where you wrote and pruned an instruction file.
 
 ---
 
@@ -31,7 +31,7 @@ Loading the remaining instructions only when they're needed is covered in [[Prog
 
 ## Wrap-up
 
-This plan covers it. The blip also links to a 2026 study comparing handwritten and generated `AGENTS.md` files. A similar study is covered in Level 3 of [[AGENTS.md]], so I left it out.
+This plan covers it. The blip also links to a 2026 study comparing handwritten and generated `AGENTS.md` files. A similar study is covered in Level 3 of [[AGENTS-md|AGENTS.md]], so I left it out.
 
 ## Review the blip
 
@@ -43,4 +43,4 @@ This plan covers it. The blip also links to a 2026 study comparing handwritten a
 - **[[Agent skill cognitive surrender]]**: importing external instruction sets wholesale makes bloat worse.
 - **[[Harness quality evaluation]]**: the way to re-evaluate instructions against each new model.
 - **[[Claude Code]]**: Anthropic removed most of its system prompt for newer models.
-- **[[AGENTS.md]]**: one of the instruction files that tends to bloat.
+- **[[AGENTS-md|AGENTS.md]]**: one of the instruction files that tends to bloat.

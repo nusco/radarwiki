@@ -35,12 +35,6 @@ Unlike AI-generated courses, the plans in RadarWiki point to material created by
 
 ### My Backlog
 
-**Fix: Disambiguate name-clashing links**
-There is a file named `AGENTS.md` in the project root. When the Wikimaster generates a link to the `AGENTS.md` blip from a page in `pages` or a path in `paths`, clicking the link in Obsidian opens the project's AGENTS.md instead.
-This needs fixing for `AGENTS.md` and any other similar cases.
-- [ ] A page whose name clashes with a project file gets a different file name, and is linked everywhere with the topic's name as the alias, as for illegal and long names. `AGENTS.md.md` becomes `AGENTS-md.md`, linked as `[[AGENTS-md|AGENTS.md]]`.
-- [ ] The same holds when a new project file's name clashes with an existing page: the page is renamed.
-
 **Show learning time in index pages**
 As a learner, I want to see each page's estimated learning time next to its blip in index pages such as "Blips by year", so that I can pick a topic that fits the time I have.
 - [ ] Each blip in "Blips by year" (and in the future, other index pages) shows its page's **Time** after its name, like "Act (45m)" or "MCP by default (2h 15m)".
@@ -267,7 +261,7 @@ As a learner, I want to click a link to a topic that has no plan and get one, so
 - [ ] I ask the agent (e.g. in a sidebar) to fill it in. It asks for length and pace only if my learning preferences don't decide them.
 - [ ] The finished plan replaces the stub at the same path, so existing links keep working.
 
-Note: potential bug. When you click on a link named `AGENTS.md` for a page that doesn't exist, Obsidian creates a page named `AGENTS` in a file named `AGENTS.md`. It should be a file named `AGENTS.md.md`.
+Note: potential bug. Check that when you click on a link named, for example, `Node.js`, Obsidian creates a file with the correct name, like `Node.js.md`–or maybe roll this into the policy for tweaking file names, if it's not there already (`Node-js.md`?).
 
 **WL-3 · MVP: Fill all pending pages**
 As a learner, I want to say "fill all pending plans," so that I can click around freely and generate everything later.

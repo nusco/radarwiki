@@ -14,7 +14,7 @@ What coding agents are, and how to give them the right context.
 3. [[Claude Code]] (~2 hours 40 minutes)
 4. [[Prompt engineering]] (~2 hours 15 minutes)
 5. [[Context engineering]] (~2 hours 45 minutes)
-6. [[AGENTS.md]] (~2 hours)
+6. [[AGENTS-md|AGENTS.md]] (~2 hours)
 7. [[Curated shared instructions for software teams]] (~1 hour 15 minutes)
 8. [[Agent instruction bloat]] (~55 minutes)
 9. [[Complacency with AI-generated code]] (~1 hour 20 minutes)

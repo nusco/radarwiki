@@ -6,7 +6,7 @@
 - **Updated:** 2026-11-25
 - **Status:** #undone
 
-This plan assumes that you know what [[Agent Skills]] and [[AGENTS.md]] are, and that you've used hooks or other checks with a coding agent.
+This plan assumes that you know what [[Agent Skills]] and [[AGENTS-md|AGENTS.md]] are, and that you've used hooks or other checks with a coding agent.
 
 ---
 
@@ -42,4 +42,4 @@ This plan covers the deterministic half well. Evaluating skills and plugins is s
 ## Related blips
 
 - **[[Agent Skills]]**: one of the non-deterministic parts of a harness that need evaluating.
-- **[[AGENTS.md]]**: another part of the harness whose effect should be checked, not assumed.
+- **[[AGENTS-md|AGENTS.md]]**: another part of the harness whose effect should be checked, not assumed.

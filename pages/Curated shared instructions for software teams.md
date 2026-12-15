@@ -6,7 +6,7 @@
 - **Updated:** 2026-12-12
 - **Status:** #undone
 
-This plan assumes that you know what an [[AGENTS.md]] is, and that your team uses coding agents.
+This plan assumes that you know what an [[AGENTS-md|AGENTS.md]] is, and that your team uses coding agents.
 
 ---
 
@@ -40,4 +40,4 @@ This plan covers it. The practice is simple: the hard part is keeping the instru
 
 ## Related blips
 
-- **[[AGENTS.md]]**: the simplest way to share instructions with a team is to commit an AGENTS.md to the repository.
+- **[[AGENTS-md|AGENTS.md]]**: the simplest way to share instructions with a team is to commit an AGENTS.md to the repository.

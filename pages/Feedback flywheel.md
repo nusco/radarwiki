@@ -6,7 +6,7 @@
 - **Updated:** 2026-11-25
 - **Status:** #undone
 
-This plan assumes that you use a coding agent with an instruction file, such as `CLAUDE.md` or [[AGENTS.md]].
+This plan assumes that you use a coding agent with an instruction file, such as `CLAUDE.md` or [[AGENTS-md|AGENTS.md]].
 
 ---
 
@@ -48,4 +48,4 @@ This plan covers it: the technique is a habit, and the rest comes from practice.
 - **[[Self-improving harness]]**: has an agent run the loop, where the flywheel keeps people choosing which changes to make.
 - **[[Agent suggestion box]]**: collects the problems that agents report, as one input to the flywheel.
 - **[[Feedback sensors for coding agents]]**: show which checks keep failing, another input to the flywheel.
-- **[[AGENTS.md]]**: one of the shared files the flywheel keeps updating.
+- **[[AGENTS-md|AGENTS.md]]**: one of the shared files the flywheel keeps updating.

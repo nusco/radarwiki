@@ -28,7 +28,7 @@ Instead of putting everything in the context up front, give the model a short ma
 Recognize the technique in the tools you use, and apply it to your own instruction files.
 
 - [ ] **~5 min** · Read: [Your CLAUDE.md should be a map, not your entire product context](https://contra.com/community/HDedmzbW-your-claudemd-should-be-a-map) (Sebastian Avelar, Aug 2026, ~2 min) — a short practitioner post with the simplest form of the technique: the root instruction file becomes an index of small docs.
-- [ ] **~45 min** · **Do:** Take the instruction file of a project you work on (`CLAUDE.md` or `AGENTS.md`), or the one you wrote in [[AGENTS.md]]. Move every section that only matters for some tasks into its own file, and replace it with one line that says when to read that file. Run `/context` before and after, and compare. Then give the agent a task that needs one of the moved files, and check that it finds it.
+- [ ] **~45 min** · **Do:** Take the instruction file of a project you work on (`CLAUDE.md` or `AGENTS.md`), or the one you wrote in [[AGENTS-md|AGENTS.md]]. Move every section that only matters for some tasks into its own file, and replace it with one line that says when to read that file. Run `/context` before and after, and compare. Then give the agent a task that needs one of the moved files, and check that it finds it.
 
 The other forms of the technique have their own pages: skills in [[Agent Skills]], deferred MCP tools in [[MCP by default]], and the risks of letting instruction files grow in [[Agent instruction bloat]].
 
@@ -43,7 +43,7 @@ This plan covers it: the technique is simple, and the depth is in the mechanisms
 ## Related blips
 
 - **[[Context engineering]]**: the blip calls progressive disclosure a context engineering technique.
-- **[[AGENTS.md]]**: a lean AGENTS.md that links to more detailed docs is one of the blip's examples.
+- **[[AGENTS-md|AGENTS.md]]**: a lean AGENTS.md that links to more detailed docs is one of the blip's examples.
 - **[[Agent Skills]]**: skills load only their descriptions up front, and their bodies on demand.
 - **[[Retrieval-augmented generation (RAG)]]**: retrieves only the relevant documents at query time, a retrieval-based form of the technique.
 - **[[GraphRAG]]**: the same, with retrieval guided by a knowledge graph.

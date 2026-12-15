@@ -6,7 +6,7 @@
 - **Updated:** 2026-12-12
 - **Status:** #undone
 
-This plan assumes that you know what [[Agent Skills]] and an [[AGENTS.md]] are.
+This plan assumes that you know what [[Agent Skills]] and an [[AGENTS-md|AGENTS.md]] are.
 
 ---
 
@@ -40,4 +40,4 @@ This plan covers it. For the full catalog of refactorings, see Fowler's [*Refact
 ## Related blips
 
 - **[[Agent Skills]]**: a skill is a natural place for a team's map from smells to refactorings, loaded only when it's needed.
-- **[[AGENTS.md]]**: the simplest place for the generic part of the map, such as a pointer to *Refactoring*.
+- **[[AGENTS-md|AGENTS.md]]**: the simplest place for the generic part of the map, such as a pointer to *Refactoring*.

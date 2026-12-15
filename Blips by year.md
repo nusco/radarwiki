@@ -596,7 +596,7 @@ Every blip that has a page in this wiki, by the years when it appeared in the Th
 <li><a class="internal-link" data-href="pages/AG-UI Protocol.md" href="pages/AG-UI%20Protocol.md">AG-UI Protocol</a></li>
 <li><a class="internal-link" data-href="pages/Agent Development Kit (ADK).md" href="pages/Agent%20Development%20Kit%20%28ADK%29.md">Agent Development Kit (ADK)</a></li>
 <li><a class="internal-link" data-href="pages/Agent-to-Agent (A2A) Protocol.md" href="pages/Agent-to-Agent%20%28A2A%29%20Protocol.md">Agent-to-Agent (A2A) Protocol</a></li>
-<li><a class="internal-link" data-href="pages/AGENTS.md.md" href="pages/AGENTS.md.md">AGENTS.md</a></li>
+<li><a class="internal-link" data-href="pages/AGENTS-md.md" href="pages/AGENTS-md.md">AGENTS.md</a></li>
 <li><a class="internal-link" data-href="pages/Agno.md" href="pages/Agno.md">Agno</a></li>
 <li><a class="internal-link" data-href="pages/AI Design Reviewer.md" href="pages/AI%20Design%20Reviewer.md">AI Design Reviewer</a></li>
 <li><a class="internal-link" data-href="pages/AI for code migrations.md" href="pages/AI%20for%20code%20migrations.md">AI for code migrations</a></li>
