@@ -35,3 +35,4 @@ This plan is enough for a generalist. Distributed transactions in general, and t
 
 - **[[Restate]]**: a durable execution platform that fills the same role.
 - **[[Ignoring durability in agent workflows]]**: the antipattern that durable execution platforms like Temporal help avoid in agent systems.
+- **[[Golem]]**: another durable computing platform, built on WebAssembly components.

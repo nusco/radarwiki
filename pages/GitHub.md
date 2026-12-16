@@ -38,6 +38,6 @@ This plan covers it. GitHub's automation platform has its own blip, [[GitHub Act
 ## Related blips
 
 - **[[Git]]**: the March 2012 version says that Git's popularity is supported by GitHub.
-- **[[Distributed version control]]**: the January 2011 version calls GitHub one of the main reasons why Git became the leading distributed version control tool.
 - **[[GitHub Actions]]**: GitHub's CI/CD platform, a later blip.
 - **[[Jujutsu]]**: a newer version control system that works with Git repositories hosted on GitHub.
+- **[[GitButler]]**: a Git client that groups changes into pull requests and issues them on GitHub.

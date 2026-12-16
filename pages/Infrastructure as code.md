@@ -47,3 +47,4 @@ This plan covers the technique. The tools have their own plans, from [[Puppet]] 
 - **[[Puppet]]**: one of the two tools that the January 2011 version names.
 - **[[Terraform]]**: the tool that became the most common way to describe cloud infrastructure.
 - **[[Immutable servers]]**: a technique built on infrastructure as code, which replaces servers instead of changing them.
+- **[[SST]]**: a framework that defines applications and their infrastructure together in TypeScript.

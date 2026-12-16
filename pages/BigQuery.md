@@ -40,3 +40,4 @@ This plan covers it. Analytics at this scale is also the subject of [[Advanced a
 - **[[Advanced analytics]]**: a technique from the same edition that needs this kind of large-scale data processing.
 - **[[Apache Pig]]**: the Hadoop-based way to analyze large datasets at the time, which needed a cluster of your own.
 - **[[Snowflake]]**: a later cloud data warehouse built on the same idea of separate storage and compute.
+- **[[dbt]]**: the transformation tool most often used to build models in warehouses like BigQuery.

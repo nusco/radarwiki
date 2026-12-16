@@ -46,3 +46,4 @@ This plan covers it for a generalist. Its main open-source alternative is covere
 - **[[SGLang]]**: the other main open-source serving engine, usually compared with vLLM.
 - **[[Ray]]**: the distributed runtime that vLLM can use for serving across several GPUs and machines.
 - **[[SkyPilot]]**: a way to deploy vLLM in the cloud, finding the cheapest available GPUs.
+- **[[FastChat]]**: a serving platform that can host models with vLLM workers behind one OpenAI-compatible API.

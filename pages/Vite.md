@@ -42,3 +42,4 @@ The 2021 and 2023 blips mention esbuild, which Vite used during development. I l
 - **[[esbuild]]**: the fast bundler that Vite was built on until Vite 8.
 - **[[React JS]]**: React deprecated Create React App in 2025, and recommends Vite among the build tools for new projects.
 - **[[Module Federation]]**: shares code between micro frontends, and works with Vite since version 2.0.
+- **[[Rspack]]**: another fast bundler that teams migrate to from webpack, compatible with webpack's plugins.
