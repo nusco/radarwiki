@@ -4,10 +4,10 @@ A wiki to learn software things. Each page is a mini-course on a topic from [Tho
 
 In RadarWiki, everyone does what they do best:
 
-- **Humans** curate the topics and produce the content.
-- **Agents** assemble and maintain the courses.
+- **Humans** select the topics and produce the content.
+- **Agents** assemble the content into courses.
 
-The result is a [collection](pages) of [very quick courses](pages/Pi.md) that feel crafted, not slop.
+The result is a [growing collection](pages) of [very quick courses](pages/Pi.md) that feel crafted, not slop.
 
 ## How to Use It
 
